@@ -429,7 +429,7 @@ const db=new Promise(r=>{try{const o=indexedDB.open('trip',1);o.onupgradeneeded=
 const photos={};
 async function put(k,v){const d=await db;if(!d)return false;return new Promise(r=>{const t=d.transaction('p','readwrite');v?t.objectStore('p').put(v,k):t.objectStore('p').delete(k);t.oncomplete=()=>r(true);t.onerror=t.onabort=()=>r(false)})}
 const boxes={};
-function build(s){const el=document.createElement('div');el.className='quest';el.innerHTML=`<b>第 ${+s.id.split('_')[1]+1} 關｜${s.n}</b><p>${s.story}</p>${s.t.map(t=>`<label><input type="checkbox" data-t="${t.id}">${t.o?'（選做）':''}${t.x}</label>`).join('')}<p><small>完成條件：勾完所有非選做任務（全是選做時完成任一項）。付費或受天候影響的項目可略過並記在心得。</small></p><span data-st="${s.id}"></span><b>我的紀錄</b><textarea data-note="${s.id}" placeholder="感受或心得"></textarea><div data-ph="${s.id}"></div><label class="btn">加入照片<input type="file" accept="image/*" data-up="${s.id}" hidden></label><button data-rm="${s.id}" hidden>移除照片</button>`;return el}
+function build(s){const el=document.createElement('div');el.className='quest';el.innerHTML=`<b>第 ${+s.id.split('_')[1]+1} 關｜${s.n}</b><p>${s.story}</p>${s.t.map(t=>`<label><input type="checkbox" data-t="${t.id}">${t.o?'（選做）':''}${t.x}</label>`).join('')}<p><small>完成條件：勾完所有非選做任務（全是選做時完成任一項）。付費或受天候影響的項目可略過並記在心得。</small></p><span data-st="${s.id}"></span><b>我的紀錄</b><textarea data-note="${s.id}" placeholder="感受或心得"></textarea><div data-ph="${s.id}"></div><label class="btn">加入照片（每關最多 5 張）<input type="file" multiple accept="image/*" data-up="${s.id}" hidden></label><button data-rm="${s.id}" hidden>移除照片</button>`;return el}
 const SEL=['#list1>details','#list>details','#list3>details','#d4 details'];
 function attach(){all.forEach((day,d)=>day.forEach(s=>{const c=[...document.querySelectorAll(SEL[d])].find(x=>x.querySelector('summary').textContent.includes(s.k));const el=boxes[s.id]||(boxes[s.id]=build(s));if(c){if(el.parentNode!==c)c.appendChild(el)}else if(!el.isConnected||el.parentNode.matches('details')){document.querySelector(`#d${d+1} main`).appendChild(el)}}))}
 const old=ver;ver=function(){Object.values(boxes).forEach(b=>{if(b.closest('#list1'))b.remove()});old();attach()};
@@ -443,12 +443,17 @@ all.flat().forEach(s=>{const e=boxes[s.id].querySelector('[data-st]'),ok=done(s)
 all.forEach((day,d)=>{const x=stat(day),ok=x.n===x.m;if(!ok)seen.delete('day'+d);top[d].innerHTML=`<b>今日闖關 ${x.p}%</b>（${x.n}/${x.m}）<progress max="${x.m}" value="${x.n}"></progress>${ok?stamp('day'+d,`DAY ${d+1} 完成`):''}`});
 const S=all.flat(),x=stat(S),got=S.filter(done),tk=S.flatMap(s=>s.t),cu=tk.filter(t=>t.c==='文'&&D[t.id]).length;
 const badges=Object.entries(CAT).map(([c,n])=>{const r=tk.filter(t=>t.c===c&&!t.o);return r.every(t=>D[t.id])?stamp('c'+c,n):''}).join('')+all.map((day,d)=>day.every(s=>req(s).every(t=>D[t.id]))?stamp('hd'+d,`DAY ${d+1} 完成`):'').join('')+(x.n===x.m?stamp('all','東京旅行總成就'):'');
-home.innerHTML=`<div class="box"><b>旅行護照・四天完成 ${x.p}%</b><progress max="${x.m}" value="${x.n}"></progress>${all.map((day,d)=>`DAY ${d+1}：${stat(day).p}%`).join('｜')}<br>景點印章 ${got.length}/${S.length}｜文化任務 ${cu}｜照片 ${Object.keys(photos).length}<br>${got.map(s=>stamp('h'+s.id,s.n)).join('')}${badges}</div>`;first=false}
+home.innerHTML=`<div class="box"><b>旅行護照・四天完成 ${x.p}%</b><progress max="${x.m}" value="${x.n}"></progress>${all.map((day,d)=>`DAY ${d+1}：${stat(day).p}%`).join('｜')}<br>景點印章 ${got.length}/${S.length}｜文化任務 ${cu}｜照片 ${Object.values(photos).flat().length}<br>${got.map(s=>stamp('h'+s.id,s.n)).join('')}${badges}</div>`;first=false}
 document.querySelectorAll('[data-t]').forEach(c=>{c.checked=!!D[c.dataset.t];c.onchange=()=>{D[c.dataset.t]=c.checked;save();paint()}});
-const show=id=>{const b=boxes[id];b.querySelector('[data-ph]').innerHTML=photos[id]?`<img alt="我的旅行照片" src="${photos[id]}">`:'';b.querySelector('[data-rm]').hidden=!photos[id]};
+const list=id=>[].concat(photos[id]||[]);
+const show=id=>{const b=boxes[id],w=b.querySelector('[data-ph]');w.innerHTML=list(id).map((v,i)=>`<figure style="margin:8px 0"><img alt="我的旅行照片 ${i+1}" src="${v}"><button class="rmx" data-i="${i}">移除這張</button></figure>`).join('');
+w.querySelectorAll('.rmx').forEach(x=>x.onclick=async()=>{if(!x.dataset.ok){x.dataset.ok=1;x.textContent='再按一次確定移除';return}const a=list(id);a.splice(+x.dataset.i,1);const ok=await put(id,a.length?a:null);if(!ok)return;if(a.length)photos[id]=a;else delete photos[id];show(id);paint()})};
+const small=f=>new Promise((res,rej)=>{const u=URL.createObjectURL(f),im=new Image();im.onload=()=>{const k=Math.min(1,1000/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);URL.revokeObjectURL(u);res(cv.toDataURL('image/jpeg',.8))};im.onerror=rej;im.src=u});
 all.flat().forEach(s=>{const b=boxes[s.id],n=b.querySelector('textarea');n.value=D['n_'+s.id]||'';n.oninput=()=>{D['n_'+s.id]=n.value;save()};
-b.querySelector('[data-rm]').onclick=async()=>{await put(s.id,null);delete photos[s.id];show(s.id);paint()};
-b.querySelector('[data-up]').onchange=e=>{const f=e.target.files[0];if(!f)return;const u=URL.createObjectURL(f),im=new Image();im.onload=async()=>{const k=Math.min(1,1000/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);URL.revokeObjectURL(u);const v=cv.toDataURL('image/jpeg',.8);const ok=await put(s.id,v);photos[s.id]=v;show(s.id);if(!ok)b.querySelector('[data-ph]').insertAdjacentHTML('beforeend','<div class="warn">這台裝置無法保存照片，重新整理後會消失。</div>');paint()};im.src=u;e.target.value=''}});
+b.querySelector('[data-up]').onchange=async e=>{const fs=[...e.target.files];e.target.value='';const a=list(s.id),room=5-a.length;let bad=0;
+for(const f of fs.slice(0,room)){try{a.push(await small(f))}catch(x){bad++}}
+if(a.length){photos[s.id]=a;const ok=await put(s.id,a);show(s.id);paint();if(!ok)b.querySelector('[data-ph]').insertAdjacentHTML('beforeend','<div class="warn">照片沒有存成功，重新整理後會消失。</div>')}
+if(fs.length>room||bad)b.querySelector('[data-ph]').insertAdjacentHTML('beforeend',`<div class="warn">每關最多 5 張。${bad?'有 '+bad+' 張讀取失敗。':'超出的沒有加入。'}</div>`)}});
 paint();
 db.then(d=>{if(!d)return;d.transaction('p').objectStore('p').openCursor().onsuccess=e=>{const c=e.target.result;if(!c)return paint();if(boxes[c.key]){photos[c.key]=c.value;show(c.key)}c.continue()}});
 })();
@@ -473,7 +478,8 @@ $('xj').onclick=()=>send('tokyo-journal.html','text/html',fullPage());
 $('xb').onclick=()=>{if(!ready){$('xm').textContent='讀不到照片，未匯出。';return}send('tokyo-backup.json','application/json',JSON.stringify({D,photos:ready}))};
 $('xr').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());if(!j.D||!j.photos)throw 0;if(!window.restoreOK){window.restoreOK=true;e.target.value='';$('xm').textContent='還原會覆蓋目前紀錄。確定的話，請再選一次備份檔。';return}const d=await db();await new Promise((ok,no)=>{const t=d.transaction('p','readwrite');t.objectStore('p').clear();for(const k in j.photos)t.objectStore('p').put(j.photos[k],k);t.oncomplete=ok;t.onerror=t.onabort=no});localStorage.tdl=JSON.stringify(j.D);location.reload()}catch(x){$('xm').textContent='還原失敗，請確認選的是備份檔。'}};
 // 新照片加入後，回首頁匯出時重新讀取
-document.querySelectorAll('[data-up],[data-rm]').forEach(x=>x.addEventListener(x.dataset.up?'change':'click',()=>setTimeout(prep,1500)));
+document.addEventListener('change',e=>{if(e.target.dataset.up)setTimeout(prep,3000)});
+document.addEventListener('click',e=>{if(e.target.classList.contains('rmx'))setTimeout(prep,800)});
 })();
 </script>
 <script>
@@ -483,7 +489,7 @@ const live=[...document.body.querySelectorAll('input,textarea')];
 live.forEach(e=>{if(e.tagName==='TEXTAREA')e.textContent=e.value;else if(e.type==='checkbox')e.toggleAttribute('checked',e.checked);else if(e.type!=='file')e.setAttribute('value',e.value)});
 const doc=document.documentElement.cloneNode(true);
 if(!was)document.querySelector('[data-ver="0"]').click();
-doc.querySelectorAll('script,#next,.nx,nav,input[type=file],#xj,#xb,#xm,label.btn').forEach(e=>e.remove());
+doc.querySelectorAll('script,#next,.nx,nav,input[type=file],.rmx,[data-rm],#xj,#xb,#xm,label.btn').forEach(e=>e.remove());
 doc.querySelectorAll('details').forEach(e=>e.setAttribute('open',''));
 [0,1,2,3,4].forEach(i=>doc.querySelector('#d'+i).removeAttribute('hidden'));
 const body=doc.querySelector('body');body.insertBefore(body.querySelector('#d0'),body.firstChild);
