@@ -1,0 +1,495 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>東京旅行手冊 2027.1.14–16</title>
+<meta name="claude:search" content="東京迪士尼樂園一日旅遊手冊，繁體中文。含第一天東京、第二天迪士尼與第三天河口湖，可查看行程、交通、動線示意圖、預約清單並勾選進度。奶油白、香檳金、深藍與柔粉色的手機版旅行指南。">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--cream:#fbf6ea;--gold:#c2a05e;--navy:#17264d;--pink:#f2cfd5;--card:#fffdf7}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:52px}
+body{margin:0;background:var(--cream);color:var(--navy);font:16px/1.75 "Noto Sans TC",sans-serif;padding-bottom:calc(120px + env(safe-area-inset-bottom))}
+h1,h2,summary b{font-family:"Noto Serif TC",serif}
+#next{position:sticky;top:0;z-index:5;background:var(--navy);color:var(--cream);padding:calc(8px + env(safe-area-inset-top)) 16px 8px;font-size:14px}
+header{background:var(--navy);color:var(--cream);text-align:center;padding:24px 16px 0}
+h1{font-size:34px;line-height:1.35;margin:8px 0}
+header svg{display:block;width:100%;max-width:520px;margin:auto}
+main{max-width:720px;margin:auto;padding:0 16px}
+h2{font-size:23px;margin:40px 0 12px;border-bottom:2px solid var(--gold);padding-bottom:4px}
+.box,details{background:var(--card);border:1px solid var(--gold);border-radius:14px;padding:12px 14px;margin:10px 0}
+summary{cursor:pointer;min-height:44px}summary small{display:block;opacity:.75}
+.warn{background:var(--pink);border-radius:10px;padding:8px 12px;margin:8px 0}
+button,.btn{font:inherit;min-height:44px;padding:6px 14px;border-radius:22px;border:1px solid var(--gold);background:var(--card);color:var(--navy);text-decoration:none;display:inline-block;margin:3px}
+button.on{background:var(--navy);color:var(--cream)}
+label{display:flex;gap:10px;align-items:flex-start;min-height:44px;padding-top:8px}input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:var(--navy)}
+input[type=text]{width:100%;min-height:44px;font:inherit;border:1px solid var(--gold);border-radius:8px;padding:6px}
+#mapbox{overflow:auto;max-height:70vh;border:2px solid var(--gold);border-radius:14px;background:#f4ecd8}
+#map{display:block;width:100%}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--navy);padding-bottom:env(safe-area-inset-bottom);z-index:6;flex-direction:column}
+.days,#sub{display:flex}#sub[hidden]{display:none}.days button{flex:1;margin:6px 2px;padding:4px 0;font-size:12px;line-height:1.4;border-radius:12px}
+#d1{--navy:#141a33;--gold:#d9772e;--pink:#ffe3c9}#d1 header{background:var(--navy)}
+#d4{--navy:#3b2a78;--gold:#c8402f;--pink:#fbe3d6}#d4 header{background:#8f2a1f}
+#d3{--navy:#1f4e6e;--gold:#a47b52;--pink:#d9edf6}#d3 header{background:var(--navy)}.nx{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:calc(8px + env(safe-area-inset-top)) 16px 8px;font-size:14px}.mb{overflow:auto;border:2px solid var(--gold);border-radius:14px}.days button.on{background:var(--pink);color:var(--navy);font-weight:700}
+nav a{flex:1;text-align:center;color:var(--cream);text-decoration:none;padding:10px 0}
+a{color:var(--navy)}progress{width:100%;accent-color:var(--gold)}
+</style><style>[hidden]{display:none!important}</style></head><body>
+<div id="d2">
+<div id="next"></div>
+<header id="home"><div id="count"></div><h1>東京迪士尼樂園<br>一日童話手冊</h1><div>2027 年 1 月 15 日（五）・4 人・9:00–21:00</div>
+<svg viewBox="0 0 320 130" aria-hidden="true"><g fill="#f2cfd5"><path d="M95 130V80h20V55l12-25 12 25v20h10V40l11-35 11 35v35h10V55l12-25 12 25v25h20v50z"/></g><g fill="#c2a05e"><path d="M40 30l4 10 10 4-10 4-4 10-4-10-10-4 10-4zM270 15l3 8 8 3-8 3-3 8-3-8-8-3 8-3zM250 70l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g></svg></header>
+<main>
+<div class="box">住宿：トーセイホテル ココネ上野 <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/wwMHgNyvAbuH1GAM6?g_st=ic">飯店地圖</a><br>1 日券大人 ¥9,900<br>今日完成度 <span id="pct"></span><progress id="bar" max="1"></progress><a class="btn" href="#plan">開始今日行程</a></div>
+<div class="warn"><b>出發前必看（官方頁面，2026/12/23 查）</b><br>・煙火是「Sky Full of Colors」20:25，不是 Light the Night。<br>・Minnie @Funderland 是 13:00 遊行，只有一場；12:45 才吃完很難有好位置。建議買 DPA（¥3,500），或跳過爆米花提早卡位。<br>・當天休止：叢林巡航、小飛俠、飛濺山、幽靈公館、灰姑娘童話大廳等（原行程主要設施不在名單內）。</div>
+
+<h2>上野 → 舞濱</h2>
+<div class="box"><b>建議 06:50 出飯店</b>，約 08:00 到園口排隊。車站與車程為估計，全程約 50–70 分。
+<ol><li>步行到 JR 上野站（5–10 分）。</li><li>山手線或京濱東北線，往東京・品川方向到東京站（約 8 分）。</li><li>東京站轉 JR 京葉線。<b>月台在很遠的地下層，步行抓 15 分</b>，跟著紅色「京葉線」指標走。</li><li>搭京葉線或往舞濱方向的武藏野線，到舞濱（約 15 分）。不要搭特急。</li><li>南口步行到樂園入口（約 5 分）。</li></ol>
+IC 卡（Suica／PASMO）每人一張，進出站各感應一次。走散：各自搭到舞濱站南口剪票口外集合。
+<br><a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=Ueno+Station&destination=Tokyo+Disneyland&travelmode=transit">開啟地圖即時路線</a></div>
+
+<h2 id="mapsec">園區動線示意圖</h2>
+<p>非官方地圖、不按比例，步行時間為估計。虛線箭頭是行走順序，點號碼看詳情。</p>
+<div id="filters"></div><button id="zin">放大</button><button id="zout">縮小</button>
+<div id="mapbox"><svg id="map" viewBox="0 0 360 400"></svg></div>
+<div class="box" id="info">點地圖上的號碼查看景點。</div>
+
+<h2 id="plan">今日行程</h2><div id="list"></div>
+
+<h2 id="book">預約與 DPA</h2>
+<div class="box">DPA：App「プラン／Plans」→ Disney Premier Access → 選 4 張票 → 選時間 → 信用卡付款。一張票限買一份，<b>付款後不可取消或改期</b>。買完下一個通常要等 60 分鐘或到使用時間。表演停演會退款。
+<div id="bk"></div></div>
+<div class="box"><b>抽選（Entry Request）</b><br>入園後在 App 選 4 人一起抽米奇魔法音樂世界。場次：13:55／15:20／17:25／18:50。沒中就買 DPA（¥2,500／人）。<br><b>Mobile Order</b><br>App 選餐廳與取餐時段 → 付款 → 到時段按「準備」→ 收到通知取餐。兩人先占位、兩人取餐。</div>
+
+<h2>冬季提醒</h2>
+<div class="box">以下是季節參考，不是當天預報：東京 1 月約 2–10°C，海邊風大。<div id="winter"></div>雨天或強風時，遊行、煙火、木筏可能取消，改排室內設施與表演。</div>
+
+<h2 id="fav">收藏與四人清單</h2>
+<div class="box"><b>我收藏的景點</b><div id="favs"></div></div>
+<div class="box"><b>四人確認</b><div id="team"></div><b>拍照清單</b><div id="photo"></div><b>購物清單</b><div id="shop"></div>集合點（建議）：灰姑娘城前廣場<br><input type="text" id="sos" placeholder="緊急聯絡人（只存在你的手機）"></div>
+
+<h2>待確認與官方來源</h2>
+<div class="box">木筏當日營運時間、爆米花口味與販售點、餐點價格、Mobile Order 適用情況、遊行觀賞位置：出發當週以 App 為準。本頁沒有即時等待時間。</div>
+<a class="btn" href="https://www.tokyodisneyresort.jp/tdl/daily/calendar/20270115/">1/15 官方時間表</a><a class="btn" href="https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess.html">DPA 價格</a><a class="btn" href="https://www.tokyodisneyresort.jp/tdl/restaurant.html">官方菜單</a><a class="btn" href="https://www.tokyodisneyresort.jp/tdl/attraction.html">設施限制</a>
+</main>
+</div>
+<div id="d1" hidden>
+<header style="padding:calc(24px + env(safe-area-inset-top)) 16px 0"><div>DAY 01｜TOKYO 第一章</div><h1>東京初見<br>麻布十番與六本木夜</h1><div>First Encounter with Tokyo — Azabu-Juban &amp; Roppongi Night<br>2027/01/14（四）</div>
+<svg viewBox="0 0 320 110" aria-label="東京夜景插畫"><path fill="#28325c" d="M0 110V65h35v20h30V50h30v40h30V70h25v40zM190 110V60h28v25h30V45h30v35h42v30z"/><path stroke="#ff7a2e" stroke-width="4" fill="none" d="M135 108L157 15l22 93M145 72h24M151 45h12M157 15V2"/></svg></header>
+<main>
+<div class="box" style="border-width:3px"><b>🎟 六本木 63ANGEL（ROKUSAN ANGEL）</b> <span class="warn">已購票</span><br><b>18:00 前抵達</b>｜11,500 方案（幣別、名稱依訂單）<br>港區六本木 3-8-15 B2F<div class="warn"><b>未滿 20 歲不可入場</b>（官網），四人都帶護照。</div>官網場次：1 部 18:00 入場／18:30 開演（約 19:50 結束）；2 部 20:00／20:30；3 部 22:10／22:40。<b>你的場次以票券為準。</b><br><a class="btn" target="_blank" rel="noopener" href="https://rokusanangel.jp/">官網</a><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/yFVQivxTwaV5aH8v6?g_st=ic">地圖</a></div>
+<div class="box">✈️ CI100　09:30 桃園 T2 → 13:30 成田 T2<br><b>住宿：トーセイホテル ココネ上野</b><br>TOSEI HOTEL COCONE 上野<br>東京都台東区東上野2-18-5<br>入住 15:00／退房 10:00（以訂房確認信為準）<br>注意：不是「上野御徒町」分館。<input type="text" data-j="hotel" value="トーセイホテル ココネ上野"><button id="h1">導航到飯店</button></div>
+<h2>選擇行程版本</h2><button data-ver="0">時間不足版</button><button data-ver="1">時間充裕版</button><p id="vnote"></p>
+<div id="list1"></div>
+<h2>路線示意圖</h2><p>非比例地圖；交通時間為估計。</p><button data-night="0">完整路線</button><button data-night="1">夜間路線</button><button id="z1">放大／還原</button><div class="mb" style="background:#f4ecd8"><svg id="map1" viewBox="0 0 360 250" style="display:block;width:100%"></svg></div><div class="box" id="info1">點號碼看景點。</div>
+<h2>第一碗東京拉麵</h2><div id="ramen"></div>
+<h2>麻布十番甜點與果子</h2><div id="sweet"></div>
+<h2>鐵塔後的晚餐</h2><div id="dinner"></div>
+<h2>迪士尼早餐補給</h2><div class="box">冷藏🧊：三明治、牛奶、豆漿（依包裝）、優格、蛋、部分飯糰。回飯店立刻冰，別常溫過夜。<div id="bf"></div><label style="display:block">四人早餐份數<input type="text" inputmode="numeric" data-j="qty" value="4"></label></div>
+<h2>第一天費用</h2><div class="box"><p>金額填「每人日圓」。63ANGEL 幣別未確認，不計入合計。</p><div id="cost"></div><p id="sum1"></p></div>
+<h2>今天認識的東京</h2><div class="box"><p><b>上野</b>是旅程的入口。江戶時代寬永寺門前聚起人潮，鐵路時代成了北方旅人到東京的玄關，戰後市集長成今天的阿美橫町，保留下町的直率。</p><p><b>麻布十番</b>藏在高樓之間。寺院門前的生意一路延續，周邊大使館多，老鋪與外國居民在同一條街買菜，步調比六本木慢得多。</p><p><b>六本木</b>戰後因駐軍與外國人聚集發展出夜生活，今天又有美術館與大型複合建築，藝術和娛樂在同一區交疊。</p><p><b>東京鐵塔</b>1958 年完工、高 333 公尺，為整合電波發送而建，也象徵戰後復興與高度成長。2012 年啟用的晴空塔高 634 公尺接手主要電視訊號，鐵塔的暖橘燈光仍是許多人心中的東京。</p></div>
+</main></div>
+<div id="d3" hidden>
+<div class="nx" id="nx3"></div>
+<header style="padding-top:24px"><div>DAY 03</div><h1>富士山・河口湖<br>攝影之旅</h1><div>A Journey to Mount Fuji &amp; Lake Kawaguchi<br>2027/01/16（六）・👤👤👤👤</div>
+<svg viewBox="0 0 320 130" aria-label="冬季富士山插畫"><path fill="#8fc3df" d="M20 105L130 25q30-14 60 0l110 80z"/><path fill="#fff" d="M130 25q30-14 60 0l30 22-20-5-15 12-20-13-18 13-15-13-32 8z"/><path fill="#3f8ea8" d="M0 105h320v25H0z"/><path fill="#a47b52" d="M45 105V55h14v50zM32 62l20-13 20 13zM34 78l18-10 18 10zM36 93l16-9 16 9z"/></svg></header>
+<main>
+<div class="box">目的地：山梨縣富士山、河口湖<br>出發地：トーセイホテル ココネ上野（東上野2-18-5） <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/wwMHgNyvAbuH1GAM6?g_st=ic">飯店地圖</a><br>4 人｜Klook 巴士／接送團｜中文導覽（團型以訂單為準）<br>07:00–08:30 接送，08:00 起出發，約 17:30 返回<br><b>截圖顯示價格 NT$2,432</b>（非保證結帳價）<br><a class="btn" target="_blank" rel="noopener" href="https://s.klook.com/c/m149zRO91O">Klook 訂單／商品頁</a><a class="btn" href="#tl3">今日行程</a><a class="btn" href="#map3s">路線地圖</a><a class="btn" href="#fuji">富士山故事</a></div>
+<h2>接送 07:00–08:30</h2><div class="box">以出發前一天最新郵件為準（約 20:00–21:00 寄出，查垃圾信箱）。旺季可能因交通延誤。接送範圍待確認。
+<div id="c_pick"></div><input type="text" data-i="guide" placeholder="導遊聯絡資訊"><input type="text" data-i="plate" placeholder="車牌／車型"><input type="text" data-i="meet" placeholder="集合地點"><button id="nav3">用集合地點開地圖</button></div>
+<h2 id="fuji">出發：認識富士山</h2><div class="box">海拔 3,776 公尺，跨山梨、靜岡兩縣，是層狀火山，由多期噴發層層堆疊而成；最近一次大噴發是 1707 年寶永噴發。自古是信仰對象（富士講登拜），也是浮世繪等藝術主題。2013 年以「信仰的對象與藝術的泉源」登錄世界文化遺產。</div>
+<h2 id="map3s">行程順序示意圖</h2><p>不按比例，也不是車輛導航；點號碼看資訊。</p><button id="z3">放大／還原</button><div class="mb"><svg id="map3" viewBox="0 0 360 300" style="display:block;width:100%"></svg></div><div class="box" id="info3">點選地圖號碼。</div>
+<h2 id="tl3">時間軸</h2><div id="list3"></div>
+<h2>忍野八海：八個池</h2><div id="pond"></div>
+<div class="box"><b>水從哪裡來？</b><br>❄️ 富士山雨雪 → 🪨 滲入熔岩層 → ⏳ 地下流動過濾（約 20 年）→ 💧 湧出成池</div>
+<h2>季節景點（非 1/16 實景）</h2><div class="box"><b>楓葉迴廊 もみじ回廊</b>：梨川沿岸，通常 11 月賞楓、辦紅葉祭與夜間點燈；植樹緣由待確認。<br><b>河口湖櫻花</b>：通常 3–4 月，花期受氣候影響。<br><b>大石公園花季</b>：薰衣草約 6 月底–7 月初，掃帚草通常秋季。<br>當天停留點依導遊安排。</div>
+<h2>攝影教室</h2><div id="lesson"></div>
+<h2>冬季注意</h2><div class="box">低溫、強風、路面與 398 階可能結冰；帶保暖外套、手套、圍巾、暖暖包、防滑鞋、行動電源。車程易暈車者先備藥、坐前排；每站先找廁所。日落約 17:00；富士山可能被雲遮住。出發前查當日預報。</div>
+<h2>預訂與費用</h2><div class="box">Klook｜2027/01/16｜4 人｜中文司機／導遊｜指定區域往返<br>不含餐飲與個人消費。午餐自由參加：炸雞／素食 ¥1,500、和牛／鰻魚 ¥3,000、飲料 ¥500。<div id="budget"></div><p id="sum"></p></div>
+<h2>出發前檢查</h2><div class="box" id="c_pre"></div>
+<h2>資料來源</h2><div class="box">忍野八海：<a href="https://www.yamanashi-kankou.jp/kankou/spot/p1_4910.html">山梨縣觀光</a>・<a href="https://www.mlit.go.jp/tagengo-db/zhTW/R1-00160.html">觀光廳解說</a>・<a href="https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202301/202301_04_jp.html">日本政府刊物</a><br>拍照黑幕（2024 年）：<a href="https://www.cnn.co.jp/travel/35219208.html">CNN 日本</a><br>富士山、淺間公園、本町通、大石公園、楓葉迴廊的說明尚未逐項附來源（待確認）。</div>
+</main></div>
+<div id="d4" hidden>
+<header style="padding:calc(24px + env(safe-area-inset-top)) 16px 0"><div>DAY 04｜東京下町・動漫文化與購物之旅</div><h1>淺草・秋葉原<br>阿美橫町</h1><div>Old Tokyo, Anime Culture &amp; Shopping<br>2027/01/17（日）・4 人</div>
+<svg viewBox="0 0 320 110" aria-label="雷門與秋葉原插畫"><path fill="#c8402f" d="M15 30h130l-12-18H27zM30 30h12v80H30zM118 30h12v80h-12z"/><ellipse cx="80" cy="66" rx="24" ry="30" fill="#e0533d"/><path fill="#3b2a78" d="M175 110V40h35v70zM215 110V15h40v95zM260 110V55h45v55z"/><path stroke="#4fe3ff" stroke-width="4" d="M182 55h20M222 32h25M222 50h25M268 70h28"/></svg></header>
+<main>
+<div class="box">住宿：トーセイホテル ココネ上野 <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/wwMHgNyvAbuH1GAM6?g_st=ic">飯店地圖</a><br>淺草（文化）→ 鰻魚午餐 → 秋葉原（文化探索）→ 女僕咖啡 → 阿美橫町（伴手禮）</div>
+<a class="btn" href="#d4map">路線地圖</a>
+<h2>今日時間軸</h2><p>建議時間，不是已預約時段。</p><div id="d4plan"></div><div id="d4tl"></div>
+<h2 id="d4map">路線示意圖</h2><div class="box" id="d4route"></div>
+<h2 class="ak">女僕咖啡廳｜下午的重要體驗</h2><div id="maid"></div>
+<h2 id="ame">AMEYOKO｜把日本帶回家</h2><p>Tokyo Souvenir Shopping</p><div id="amebox"></div>
+<h2>回台灣前食品檢查</h2><div id="customs"></div>
+<h2>第四天預算</h2><div class="box">填每人日圓。估計不等於實際消費。<div id="bud4"></div><p id="sum7"></p></div>
+<h2>今天認識的東京｜從江戶下町到動漫文化</h2><div class="box"><p>早上在<b>淺草</b>，江戶庶民拜完觀音，順著<b>仲見世</b>買點心回家，信仰和生意從來沒分開。中午一碗<b>鰻魚飯</b>，是江戶人把蒲燒做成日常講究的味道。</p><p>下午到<b>秋葉原</b>，戰後賣零件的攤位長成電器街，再變成動漫迷的聚集地；<b>女僕咖啡廳</b>把「萌」變成可以親身體驗的角色扮演。</p><p>傍晚回到<b>阿美橫町</b>，戰後的市場仍在叫賣，提著伴手禮走回上野，一天剛好從江戶走到現代。</p></div>
+<h2>資料來源與待確認</h2><div class="box"><a href="https://www.maidcafe-athome.com/tickets/akihabara-booking">at-home 官方訂票</a>・<a href="https://www.aphia.gov.tw/office/tyaphia/ws.php?id=887">防檢署問答</a>・<a href="https://news.pts.org.tw/article/798048">公視：禁帶食品</a>・<a href="https://www.gltjp.com/zh-hant/directory/item/16498/">小島屋</a>・<a href="https://livejapan.com/ja/in-tokyo/in-pref-tokyo/in-ueno/spot-lj0004520/">二木の菓子</a><br><a href="https://www.hitsumabushi.com/access/">うな鐵官網</a>・<a href="https://visit-chiyoda.tokyo/app/spot/detail/616">千代田區觀光協會</a>・<a href="https://www.mapple.net/region/a0303011003_g02060000/spot/">まっぷる淺草店家</a><br>歷史文化段落未逐項附來源；營業時間、價格與店家樓層出發前再確認。</div>
+</main></div>
+<div id="d0" hidden><header style="padding:32px 16px"><h1>東京旅行手冊</h1><div>2027 年 1 月</div></header><main id="homelist"></main></div>
+<nav><div class="days"><button data-day="0">🏠<br>首頁</button><button data-day="1">第一天<br>東京初見</button><button data-day="2">第二天<br>迪士尼</button><button data-day="3">第三天<br>富士山</button><button data-day="4">第四天<br>淺草秋葉原</button></div><div id="sub"><a href="#home">頂部</a><a href="#plan">行程</a><a href="#mapsec">地圖</a><a href="#book">預約</a><a href="#fav">收藏</a></div></nav>
+<script>
+// [時間,時段0早1午2晚,中文,日文／英文,x,y,故事,攻略,拍照]
+const S=[
+['09:00',0,'入園・World Bazaar','ワールドバザール／World Bazaar',180,370,'以 20 世紀初美國市街為靈感，大屋頂讓遊客雨天也能逛。','入園 10 分鐘內：開 App、確認票券群組、買美女與野獸 DPA、抽米奇表演、看表演公告、確認四人場次一致、檢查電量。','拱形屋頂下往城堡方向取景。'],
+['09:20',0,'美女與野獸：魔法故事','美女と野獣“魔法のものがたり”／Enchanted Tale of Beauty and the Beast',275,100,'改編自 1991 年動畫，2020 年開幕。走進野獸城堡，搭魔法杯跟著音樂重溫兩人相知的故事。','第一優先。DPA ¥2,500／人；實際時段看購買當下。排隊時留意城堡內的肖像與彩繪玻璃。','進場前以城堡尖塔當背景。'],
+['10:00',0,'美女與野獸村莊拍照','Belle’s Village',300,135,'重現貝兒生活的法國小鎮。','請互相幫拍，避免擋住通道。','① 小鎮街道仰拍城堡 ② 噴泉旁四人合照 ③ 店面櫥窗旁單人照。'],
+['10:20',0,'怪獸電力公司 迷藏巡遊車','モンスターズ・インク“ライド＆ゴーシーク！”／Ride & Go Seek!',300,240,'電影之後的故事：怪獸與阿布玩捉迷藏，你用手電筒找出他們。','室內、節奏溫和，適合四人。DPA ¥1,000／人；久候就先去星際旅行。','出口招牌前合照；設施內勿用閃光燈。'],
+['11:20',0,'星際旅行：冒險續航','スター・ツアーズ／Star Tours',305,285,'以《星際大戰》宇宙為舞台的 3D 模擬飛行，場景組合每次可能不同。','易暈車者看遠方畫面、不舒服就閉眼；隨身物品收好。','入口的太空主題外觀。'],
+['12:05',0,'午餐 Tomorrowland Terrace','トゥモローランド・テラス',250,265,'明日樂園的速食餐廳，以漢堡套餐為主。','09:30 前先下 Mobile Order（若適用）；兩人占位、兩人取餐，約 30 分。','帶餐點與城堡方向合照。'],
+['12:35',1,'爆米花小憩','Popcorn',225,225,'爆米花車分布全園，各車口味不同。','口味與位置用 App 查當天公告。四人買一桶分食最省；排超過 20 分就放棄，先去卡遊行。','爆米花桶加城堡。'],
+['13:00',1,'Minnie @Funderland','ミニー＠ファンダーランド',180,285,'迪士尼 Pal-Palooza「米妮的 Funderland」特別活動遊行。','當天僅 13:00 一場。DPA ¥3,500；免費區需大幅提早。四人一起到、前後兩排。','蹲低仰拍花車，勿舉高手機擋人。'],
+['13:50',1,'湯姆之島巨木筏','トムソーヤ島いかだ／Tom Sawyer Island Rafts',105,140,'取材自馬克吐溫 1876 年小說《湯姆歷險記》。','只能搭木筏上島，有吊橋與洞穴可探險。傍晚前就停航，看 App；停留約 25 分。','木筏上拍美國河。'],
+['14:25',1,'巨雷山','ビッグサンダー・マウンテン／Big Thunder Mountain',65,105,'淘金熱後的荒廢礦山，傳說中的礦車自己失控奔馳。','身高 102cm 以上。DPA ¥1,500。帽子眼鏡收好。','從對面步道拍紅色岩山；乘坐中勿拍。'],
+['15:45',1,'Harmony in Color 遊行','ディズニー・ハーモニー・イン・カラー',130,270,'以色彩為主題，各部迪士尼與皮克斯故事化成不同色調花車。','15:10 就去找位置。DPA ¥2,500。','連拍模式，拍花車轉彎處。'],
+['17:25',2,'米奇魔法音樂世界','ミッキーのマジカルミュージックワールド／Fantasyland Forest Theatre',235,75,'米奇與夥伴在森林劇場穿梭經典故事的歌舞秀，約 25 分。','重要目標。抽選或 DPA ¥2,500；建議提早 20 分到。表演中勿攝影錄影。','開演前拍劇場外觀。'],
+['17:55',2,'晚餐 Hungry Bear','ハングリーベア・レストラン／Hungry Bear Restaurant',110,235,'西部樂園的咖哩餐廳。','先確認是否支援 Mobile Order；預抓每人 ¥1,500–2,000（估計）。','木屋風門面。'],
+['18:35',2,'灰姑娘城夜景','シンデレラ城／Cinderella Castle',180,190,'以 1950 年動畫《仙履奇緣》為靈感，高約 51 公尺。','城堡燈光演出 18:00、18:15、18:30、18:45、20:45。','廣場正面，開夜景模式、關閃光燈。'],
+['19:25',2,'夢之光電子大遊行','エレクトリカルパレード・ドリームライツ／Dreamlights',225,310,'電子大遊行 1985 年登場，2001 年改版為 Dreamlights，百萬燈飾點亮童話。','18:55 卡位。DPA ¥2,500。穿暖、坐墊防寒。','關閃光燈、手肘夾緊防手震。'],
+['20:25',2,'Sky Full of Colors 煙火','スカイ・フル・オブ・カラーズ',150,230,'以夜空為畫布的短篇煙火。','風大會取消。遊行後不必走遠，選看得到城堡的開闊處。','城堡放畫面下方三分之一。'],
+['20:30',2,'世界市集採購','World Bazaar Shopping',140,345,'入口商店街，集中了主要伴手禮。','21:00 閉園，人潮多；大件商品可下午先買。免稅與限定商品以現場公告為準。','打烊前的街燈。']];
+const C=['#2f6fb0','#c2662d','#6b3fa0'],$=i=>document.getElementById(i);
+let D={};try{D=JSON.parse(localStorage.tdl||'{}')}catch(e){}
+const save=()=>{try{localStorage.tdl=JSON.stringify(D)}catch(e){}};
+const walk=i=>i?Math.max(1,Math.round(Math.hypot(S[i][4]-S[i-1][4],S[i][5]-S[i-1][5])/25)):0;
+function card(s,i){return `<b>${i+1}. ${s[0]} ${s[2]}</b><small>${s[3]}</small>`}
+const body=(s,i)=>`<p>${s[6]}</p><p><b>攻略</b>：${s[7]}</p><p><b>拍照</b>：${s[8]}</p>${i?`<p>從上一站步行約 ${walk(i)} 分</p>`:''}`;
+$('list').innerHTML=S.map((s,i)=>`<details id="s${i}"><summary>${card(s,i)}</summary>${body(s,i)}<label><input type="checkbox" data-k="d${i}">完成</label><button data-f="${i}">☆ 收藏</button></details>`).join('');
+function lists(id,a){$(id).innerHTML=a.map((t,i)=>`<label><input type="checkbox" data-k="${id}${i}">${t}</label>`).join('')}
+lists('bk',['美女與野獸 DPA ¥2,500（入園立即）','巨雷山 DPA ¥1,500（視排隊）','怪獸電力公司 DPA ¥1,000（視排隊）','米奇音樂世界 抽選 → DPA ¥2,500','Minnie 遊行 DPA ¥3,500（建議）','午餐 Mobile Order','晚餐 Mobile Order','遊行觀賞位置']);
+lists('winter',['發熱衣、防風外套','手套、圍巾、暖暖包','好走的防滑鞋','行動電源（低溫耗電快）','熱飲與室內休息']);
+lists('team',['4 張票已綁同一 App 群組','DPA 同一時段','表演同一場次','餐點已訂','走散就回集合點']);
+lists('photo',['城堡四人合照','美女與野獸村莊','各自單人照','夜間城堡']);
+lists('shop',['四人紀念品','同事零食禮盒','朋友伴手禮','角色周邊','限定商品']);
+function next(){const i=S.findIndex((s,i)=>!D['d'+i]),n=S.filter((s,i)=>D['d'+i]).length;
+$('pct').textContent=n+'/'+S.length;$('bar').value=n/S.length;
+$('next').textContent=i<0?'今日行程全部完成':`目前：${i?S[i-1][2]:'尚未出發'}｜下一站：${S[i][0]} ${S[i][2]}`}
+function favs(){$('favs').innerHTML=S.map((s,i)=>D['f'+i]?`<a class="btn" href="#s${i}">${s[2]}</a>`:'').join('')||'在行程卡片按收藏就會出現在這裡。';
+document.querySelectorAll('[data-f]').forEach(b=>{const on=D['f'+b.dataset.f];b.textContent=on?'★ 已收藏':'☆ 收藏';b.classList.toggle('on',!!on)})}
+let F=-1,Z=1;
+function draw(){const p=S.map((s,i)=>i).filter(i=>F<0||S[i][1]===F);
+let h=[['西部樂園',60,190],['夢幻樂園',180,45],['明日樂園',300,205],['探險樂園',60,320],['卡通城',320,50],['入口',180,395]].map(a=>`<text x="${a[1]}" y="${a[2]}" text-anchor="middle" font-size="12" fill="#17264d" opacity=".6">${a[0]}</text>`).join('');
+h+='<ellipse cx="72" cy="130" rx="60" ry="42" fill="#bcd6e4"/>';
+p.slice(1).forEach((i,k)=>{const a=S[p[k]],b=S[i],c=C[b[1]],ang=Math.atan2(b[5]-a[5],b[4]-a[4])*180/Math.PI;
+h+=`<path d="M${a[4]} ${a[5]}L${b[4]} ${b[5]}" stroke="${c}" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M-4-4L4 0L-4 4Z" fill="${c}" transform="translate(${(a[4]+b[4])/2} ${(a[5]+b[5])/2}) rotate(${ang})"/>`});
+p.forEach(i=>{const s=S[i];h+=`<g data-p="${i}" tabindex="0" style="cursor:pointer"><circle cx="${s[4]}" cy="${s[5]}" r="12" fill="${C[s[1]]}" stroke="#fff" stroke-width="2"/><text x="${s[4]}" y="${s[5]+4}" text-anchor="middle" font-size="11" fill="#fff">${i+1}</text></g>`});
+$('map').innerHTML=h}
+$('filters').innerHTML=['全部','上午','下午','晚上'].map((t,i)=>`<button data-t="${i-1}" class="${i?'':'on'}">${t}</button>`).join('');
+const zoom=d=>{Z=Math.min(2.5,Math.max(1,Z+d));$('map').style.width=Z*100+'%'};
+$('zin').onclick=()=>zoom(.5);$('zout').onclick=()=>zoom(-.5);
+document.addEventListener('click',e=>{const t=e.target.closest('[data-t],[data-p],[data-f]');if(!t)return;const d=t.dataset;
+if(d.t!==undefined){F=+d.t;document.querySelectorAll('[data-t]').forEach(b=>b.classList.toggle('on',b===t));draw()}
+if(d.p!==undefined){const i=+d.p;$('info').innerHTML=card(S[i],i)+body(S[i],i)}
+if(d.f!==undefined){D['f'+d.f]=!D['f'+d.f];save();favs()}});
+document.querySelectorAll('[data-k]').forEach(c=>{c.checked=!!D[c.dataset.k];c.onchange=()=>{D[c.dataset.k]=c.checked;save();next()}});
+$('sos').value=D.sos||'';$('sos').oninput=e=>{D.sos=e.target.value;save()};
+const days=Math.ceil((new Date('2027-01-15T00:00:00+09:00')-Date.now())/864e5);
+$('count').textContent=days>0?`距離出發還有 ${days} 天`:'旅行日快樂';
+draw();next();favs();
+// 第三天：[時間,停留,名稱,地圖詞,x,y,故事,文化與特色,拍照,提醒,拍照清單]
+const K=[
+['10:30','1 小時','新倉山淺間公園 Arakurayama Sengen Park','新倉山浅間公園',80,80,'下方的新倉富士淺間神社供奉木花咲耶姬。五重塔「忠靈塔」建於 1958 年，紀念戰歿者。塔、富士山加春櫻的畫面成為代表性的日本意象。','富士山信仰的山麓據點。伴手禮可找富士山造型點心。小知識：它看似古寺塔，其實是戰後的慰靈塔。','塔放前景一側、富士山置中偏另一側。長焦讓山顯大，廣角納入雪景；四人合照讓人站近鏡頭下方。','398 階，上下加拍照抓滿 1 小時；結冰濕滑，穿防滑鞋。1 月沒有櫻花。',['塔與富士山','四人合照','雪景']],
+['11:45','20 分','日川時計店・本町通 Honcho Street','日川時計店 富士吉田',150,70,'富士吉田曾是接待富士講信徒的御師町，街道沿參拜動線發展。招牌與電線框住盡頭的富士山，因社群分享走紅。','地方有傳統織物產業，街區有老店與住家。小知識：這裡是居民生活區，不是攝影棚。','道路當引導線，山放在街道盡頭，用 2–3 倍焦段壓縮距離。','不站車道、不進私人土地、不擋住戶出入口。',['街道與富士山','招牌細節']],
+['12:05','30 分','午餐','忍野八海 食事',215,100,'自由參加，導遊可能推薦餐廳；餐費不含在團費。','地方代表料理：餺飥、吉田烏龍麵。物產：山梨葡萄與葡萄製品。炸雞、和牛、鰻魚屬一般觀光餐點。','拍熱湯蒸氣與麵條特寫。','注意集合時間；價格以現場為準。',['在地料理']],
+['12:35','1 小時','忍野八海 Oshino Hakkai','忍野八海',270,145,'過去的湖乾涸後留下湧泉。富士講信徒登山前在此淨身；19 世紀大寄友右衛門整理為八海。屬世界遺產構成資產。','居民用泉水飲用、生活與灌溉。可找忍野豆腐、草餅、烤魚與農產品（營業與價格待確認）。茅草屋、水車、木橋是村落風景。','拍清水與魚、水車、茅草屋；蹲低取倒影，偏光鏡可減反光。','村中央大池不屬八海。不投幣、不把手放入池中。出口池較遠，步行約 10 分。',['清澈池水與魚','水車與茅屋','水面倒影']],
+['14:30','20 分','羅森 富士河口湖町役場前店','ローソン 富士河口湖町役場前店',220,215,'日本便利商店是日常生活據點；藍色招牌上方出現富士山的反差在社群爆紅。','可買熱食、飯糰、季節甜點。','停在合法人行道，低角度讓山落在招牌上方。','2024 年當地曾為拍照亂象設黑幕；2027 年 1 月現況待確認，不保證能同框。禁止穿越或站上馬路、擋出入口。',['招牌與富士山']],
+['15:20','50 分','河口湖大石公園 Oishi Park','河口湖 大石公園',130,230,'河口湖由熔岩堰塞形成，公園在北岸，隔湖望富士山。有約 350 公尺花道與河口湖自然生活館。','當地農產與藍莓製品。冬季看雪頂與湖景，非花季。','地平線放三分線；無風時拍倒影；逆光時把曝光調低。','湖風冷、日落早。實際停留點依導遊安排。',['湖景雪富士','四人剪影']],
+['17:30','','返回東京','上野駅',50,265,'約 17:30 返抵。','','','週末可能塞車，晚上不排太緊。',[]]];
+const maps=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const sec=(t,x)=>x?`<details><summary>${t}</summary><p>${x}</p></details>`:'';
+const box=(k,t)=>`<label><input type="checkbox" data-c="${k}">${t}</label>`;
+$('list3').innerHTML=K.map((k,i)=>`<details id="k${i}"><summary><b>${i+1}. ${k[0]} ${k[2]}</b><small>${k[1]?'停留 '+k[1]:'行程結束'}</small></summary>${sec('景點故事',k[6])}${sec('文化知識',k[7])}${sec('拍照指南',k[8])}${sec('旅行提醒',k[9])}${k[10].map((p,j)=>box('p'+i+'_'+j,'拍：'+p)).join('')}${box('k'+i,'<b>本站完成</b>')}<button data-v="${i}"></button><a class="btn" target="_blank" rel="noopener" href="${maps(k[3])}">Google Maps</a></details>`).join('');
+$('pond').innerHTML=[['出口池','離其他池最遠、面積大','難陀','拍開闊水面'],['お釜池','湧水像鍋中沸水翻滾','跋難陀','靠欄看深藍水色'],['底抜池','傳說器物落水會消失','娑伽羅','看水草與靜水'],['銚子池','形似酒壺「銚子」','和脩吉','觀察池底湧砂'],['湧池','湧水量豐富','德叉迦','拍清水與水車周邊'],['濁池','傳說因拒絕施水而變濁','阿那婆達多','比較名稱與實際水色'],['鏡池','能映出富士山','摩那斯','無風時拍倒影'],['菖蒲池','池畔生菖蒲','優鉢羅','冬季看枯草水景']].map((p,i)=>`<details><summary><b>${i+1}. ${p[0]}</b></summary><p>${p[1]}。祀${p[2]}龍王。${p[3]}。</p></details>`).join('');
+$('lesson').innerHTML=[['手機構圖與焦段','開格線。廣角拍全景與合照、1 倍最自然、長焦放大富士山。'],['逆光與雪景','點山頭對焦；雪偏灰加 0.3–1 曝光，天空過亮就減。'],['水面與倒影','蹲低靠近水面，避開風起時刻。'],['四人合照','兩前兩後，用 0.5 倍時臉別貼邊；用定時連拍。'],['低溫電力','手機貼身保暖，帶行動電源。']].map(a=>sec(a[0],a[1])).join('');
+$('c_pick').innerHTML=['確認四人集合地點','確認接送時間','收到車輛資訊','四人到齊上車'].map((t,i)=>box('a'+i,t)).join('');
+$('c_pre').innerHTML=['確認四人訂單','確認接送範圍','收到導遊郵件','確認車牌車型','確認集合地點','確認出發時間','準備日幣','準備冬衣','準備行動電源','確認天氣'].map((t,i)=>box('b'+i,t)).join('');
+const B=[['fee','團費（NT$／每人，待確認）',2432],['lunch','午餐 ¥／人',1500],['drink','飲料 ¥／人',500],['snack','小吃 ¥／人',1000],['gift','伴手禮 ¥／人',3000],['other','其他 ¥／人',0],['rate','匯率（1 ¥ = NT$，請自行更新）',0.21]];
+$('budget').innerHTML=B.map(b=>`<label style="display:block">${b[1]}<input type="text" inputmode="decimal" data-i="${b[0]}" data-d="${b[2]}"></label>`).join('');
+function sum(){const v=k=>+(D['i_'+k]??B.find(b=>b[0]===k)[2])||0;const one=v('fee')+(v('lunch')+v('drink')+v('snack')+v('gift')+v('other'))*v('rate');$('sum').innerHTML=`<b>每人約 NT$${Math.round(one).toLocaleString()}｜四人約 NT$${Math.round(one*4).toLocaleString()}</b>`}
+function mark(){const i=K.findIndex((k,i)=>!D['k'+i]);$('nx3').textContent=i<0?'第三天行程完成':`下一站：${K[i][0]} ${K[i][2]}`;document.querySelectorAll('[data-v]').forEach(b=>b.textContent=D['v'+b.dataset.v]?'★ 已收藏':'☆ 收藏')}
+document.querySelectorAll('[data-c]').forEach(c=>{c.checked=!!D[c.dataset.c];c.onchange=()=>{D[c.dataset.c]=c.checked;save();mark()}});
+document.querySelectorAll('[data-i]').forEach(e=>{e.value=D['i_'+e.dataset.i]??e.dataset.d??'';e.oninput=()=>{D['i_'+e.dataset.i]=e.value;save();sum()}});
+$('nav3').onclick=()=>open(maps(D.i_meet||'上野駅'),'_blank');
+const M=[[40,250,'東京接送區'],...K.slice(0,6).map(k=>[k[4],k[5],k[2]]),[75,175,'楓葉迴廊（11 月）'],[180,165,'河口湖櫻花（3–4 月）'],[50,280,'返回東京']];
+const route=[0,1,2,3,4,5,6,9];
+$('map3').innerHTML=`<ellipse cx="130" cy="195" rx="85" ry="30" fill="#bfe0ee"/><polyline points="${route.map(i=>M[i][0]+','+M[i][1]).join(' ')}" fill="none" stroke="#1f4e6e" stroke-dasharray="5 4"/>`+M.map((m,i)=>`<g data-m="${i}" tabindex="0" style="cursor:pointer"><circle cx="${m[0]}" cy="${m[1]}" r="12" fill="hsl(${i*36} 55% 38%)"/><text x="${m[0]}" y="${m[1]+4}" text-anchor="middle" font-size="11" fill="#fff">${route.includes(i)?route.indexOf(i)+1:'季'}</text></g>`).join('');
+$('map3').onclick=e=>{const g=e.target.closest('[data-m]');if(!g)return;const i=+g.dataset.m,k=i>0&&i<7?K[i-1]:null,n=route[route.indexOf(i)+1];$('info3').innerHTML=`<b>${M[i][2]}</b>`+(k?`<br>${k[0]}・停留 ${k[1]}<p>${k[6]}</p><p>拍照：${k[8]}</p>`:'')+(n!==undefined&&route.includes(i)?`<br>下一站：${M[n][2]}`:'')};
+let z=false;$('z3').onclick=()=>{z=!z;$('map3').style.width=z?'220%':'100%'};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b){D['v'+b.dataset.v]=!D['v'+b.dataset.v];save();mark()}});
+sum();mark();
+// 第一天
+const G=(q,t='Google Maps')=>`<a class="btn" target="_blank" rel="noopener" href="${q.startsWith('http')?q:maps(q)}">${t}</a>`;
+// [id,時間,名稱,說明,[[按鈕,網址]],只在充裕版]
+const T=[
+['fly','13:30 抵達','成田 T2 → 上野飯店','入境領行李約 1 小時；京成 Skyliner 到京成上野約 45 分（票價約 ¥2,600，請確認）。預估 16:00 前後到飯店。先問能否寄放行李，不一定能提早入住。',[['路線','https://www.google.com/maps/dir/?api=1&origin=Narita+Terminal+2&destination=Keisei+Ueno&travelmode=transit'],['鑰匙圈介紹','https://www.dcard.tw/f/japan_travel/p/260755491'],['西瓜卡店','https://maps.app.goo.gl/j64bcgLSGJp8ZTX29']]],
+['ramen','放好行李','上野拉麵','30–40 分。排超過 20 分就換店。',[['原訂拉麵店','https://maps.app.goo.gl/qthaKs8sutBbdin1A?g_st=il']]],
+['azabu','彈性 45–75 分','麻布十番商店街','大江戶線從上野御徒町約 25 分。路線：商店街入口 → 老街 → 鯛魚燒 → 果子 → きみちゃん像與街景 → 步行往六本木（約 15 分）。',[['地圖','麻布十番商店街']],1],
+['angel','18:00 前','六本木 63ANGEL（已購票）','上野搭日比谷線直達六本木約 30 分，建議 17:00 出發。結合歌舞秀、鋼管、花魁風與偶像舞台的表演俱樂部，座位觀賞並有台上互動，和跳舞型夜店不同。拍照錄影、飲料費依現場規定。',[]],
+['tower','散場後（1 部約 20:15）','東京鐵塔夜景','日比谷線到神谷町再步行約 10 分。拍照點：①塔腳正面仰拍 ②芝公園草地旁取遠景 ③增上寺外側，古建築與塔同框 ④赤羽橋一帶人行道拍道路與塔。四人合照讓人往前站、鏡頭放低；開夜景模式、手靠欄杆。不站車道。',[['地址導航','東京都港区芝公園4-2-8'],['拍照點 1','https://www.instagram.com/p/DZkhZ8lP2E_/'],['拍照點 2','https://www.instagram.com/reel/DbnDXZPyrmY/?stkn=azU1ajVkNHg2NGd2'],['拍照點 3','https://www.threads.com/share/_3iGZPD4z/']]],
+['dinner','約 21:00','晚餐','不排長隊，太晚就超商解決。',[['超商／麥當勞貼文','https://www.threads.com/share/BAbioGKq14/']]],
+['yogurt','11:00–22:00','大谷優格（順路才買）','營業時間依原行程表。',[['地圖','https://maps.app.goo.gl/D9LzXd4BsFMP4wd3A'],['介紹','https://www.instagram.com/p/DZsFPLeSuD8/']]],
+['konbini','約 22:00','上野超商買早餐 → 回飯店','神谷町搭日比谷線直達上野約 25 分。',[['附近超商','上野駅 コンビニ']]]];
+let V=+D.ver||0,N=0,Z1=false;
+const shop=a=>a.map(x=>`<details><summary><b>${x[0]}</b><small>${x[1]}</small></summary><p>${x[2]}</p>${G(x[3])}</details>`).join('');
+$('ramen').innerHTML=shop([['らーめん鴨to葱（御徒町）','鴨清湯','鴨、蔥與水熬湯，配全粒粉細麵。常排隊。價格與營業時間看當日地圖。','らーめん鴨to葱 御徒町'],['麺処 花田 上野店','味噌','濃郁味噌湯頭，冬天暖胃。價格與營業時間看當日地圖。','麺処花田 上野店'],['一蘭 アトレ上野山下口店','豚骨','細麵、個人座位，湯頭濃淡可調，累的時候好點。約 ¥1,000 起（估）。','一蘭 アトレ上野山下口店'],['麺屋武蔵 武骨相傳','沾麵','濃厚沾汁、粗麵份量大。上野站不忍口附近。','麺屋武蔵 武骨相傳']]);
+$('sweet').innerHTML=shop([['必吃：浪花家総本店','鯛魚燒｜麻布十番 1-8-14','1909 年創業，以鯛魚造型的平價點心聞名；薄脆皮配紅豆餡，趁熱吃。11:00–19:00，週二及第三個週三公休（各站資料略有出入）。','浪花家総本店'],['豆源 本店','豆菓子','老鋪豆點心，常溫、好帶。價格與期限看包裝。','豆源本店 麻布十番'],['紀文堂','人形燒','現烤和菓子，當天或隔天吃。營業狀況請先確認。','紀文堂 麻布十番'],['麻布昇月堂','羊羹・和菓子','招牌是加了餡蜜配料的羊羹；保存方式問店員。營業狀況請先確認。','麻布昇月堂']]);
+$('dinner').innerHTML=shop([['大衆炉端 フジヤマ桜','大門｜爐端燒居酒屋','浜松町 2-1-1。週四標示營業到 23:00（L.O. 22:30），訂位與現況先確認。','大衆炉端 フジヤマ桜 大門'],['一蘭 六本木店','豚骨拉麵','表演後不想走遠時的簡單選擇。營業時間看地圖。','一蘭 六本木店'],['神谷町一帶牛丼／定食連鎖','丼飯','免排長隊，選仍營業的分店。','神谷町駅 牛丼 定食']]);
+const chk=(el,a,p)=>$(el).innerHTML=a.map((t,i)=>`<label><input type="checkbox" data-q="${p}${i}">${t}</label>`).join('');
+chk('bf',['飯糰','三明治','牛奶或豆漿','優格','香蕉','麵包／水煮蛋','茶飲','小包堅果','水'],'bf');
+const J=['機場交通','飯店到拉麵','拉麵','麻布十番點心','鐵塔交通','晚餐','超商早餐','回飯店交通','其他'];
+$('cost').innerHTML=J.map((t,i)=>`<label style="display:block">${t}（¥／人）<input type="text" inputmode="numeric" data-j="c${i}" value="${[2600,0,1100,600,200,2000,800,200,0][i]}"></label>`).join('')+'<label style="display:block">匯率（1 ¥ = NT$）<input type="text" inputmode="decimal" data-j="rate" value="0.21"></label>';
+function sum1(){const g=k=>+document.querySelector(`[data-j="${k}"]`).value||0,y=J.reduce((a,t,i)=>a+g('c'+i),0);$('sum1').innerHTML=`<b>每人 ¥${y.toLocaleString()}（約 NT$${Math.round(y*g('rate')).toLocaleString()}）<br>四人 ¥${(y*4).toLocaleString()}（約 NT$${Math.round(y*4*g('rate')).toLocaleString()}）</b>`}
+function bindQ(){document.querySelectorAll('[data-q]').forEach(c=>{c.checked=!!D[c.dataset.q];c.onchange=()=>{D[c.dataset.q]=c.checked;save()}})}
+function map1(){const P=[['成田 T2',335,30,'fly',0],['上野飯店',270,45,'fly',0],['上野拉麵',300,85,'ramen',0],['麻布十番',120,200,'azabu',0],['浪花家',165,225,'azabu',0],['63ANGEL',95,135,'angel',1],['東京鐵塔',200,160,'tower',1],['晚餐',230,205,'dinner',1],['超商',245,80,'konbini',1]].filter(p=>(V||p[3]!=='azabu')&&(!N||p[4]));
+$('map1').innerHTML=`<polyline points="${P.map(p=>p[1]+','+p[2]).join(' ')}" fill="none" stroke="#141a33" stroke-dasharray="5 4"/>`+P.map((p,i)=>`<g data-o="${i}" tabindex="0" style="cursor:pointer"><circle cx="${p[1]}" cy="${p[2]}" r="12" fill="#c4581c"/><text x="${p[1]}" y="${p[2]+4}" text-anchor="middle" font-size="11" fill="#fff">${i+1}</text><text x="${p[1]}" y="${p[2]+25}" text-anchor="middle" font-size="10" fill="#141a33">${p[0]}</text></g>`).join('');
+$('map1').onclick=e=>{const g=e.target.closest('[data-o]');if(!g)return;const i=+g.dataset.o,p=P[i],t=T.find(t=>t[0]===p[3]);$('info1').innerHTML=`<b>${p[0]}</b><br>${t[1]}<p>${t[3]}</p>下一站：${P[i+1]?P[i+1][0]:'回飯店休息'}<br>${G(p[0]==='上野飯店'?'https://maps.app.goo.gl/wwMHgNyvAbuH1GAM6?g_st=ic':p[0]==='63ANGEL'?'六本木3-8-15':p[0]+' 東京')}`};
+document.querySelectorAll('[data-night]').forEach(b=>b.classList.toggle('on',+b.dataset.night===N))}
+function ver(){$('list1').innerHTML=T.filter(t=>V||!t[5]).map(t=>`<details${t[0]==='angel'?' open':''}><summary><b>${t[2]}</b><small>${t[1]}</small></summary><p>${t[3]}</p>${t[4].map(l=>G(l[1],l[0])).join('')}<label><input type="checkbox" data-q="t_${t[0]}">完成</label></details>`).join('');
+$('vnote').innerHTML=V?'<span class="warn" style="display:block">要約 14:45 前從飯店出發才來得及。13:30 降落通常做不到。</span>':'建議版本：拉麵後直接去六本木。';
+document.querySelectorAll('[data-ver]').forEach(b=>b.classList.toggle('on',+b.dataset.ver===V));bindQ();map1()}
+document.querySelectorAll('[data-ver]').forEach(b=>b.onclick=()=>{V=+b.dataset.ver;D.ver=V;save();ver()});
+document.querySelectorAll('[data-night]').forEach(b=>b.onclick=()=>{N=+b.dataset.night;map1()});
+document.querySelectorAll('[data-j]').forEach(e=>{e.value=D['j_'+e.dataset.j]??e.value;e.oninput=()=>{D['j_'+e.dataset.j]=e.value;save();sum1()}});
+$('h1').onclick=()=>open('https://maps.app.goo.gl/wwMHgNyvAbuH1GAM6?g_st=ic','_blank');
+$('z1').onclick=()=>{Z1=!Z1;$('map1').style.width=Z1?'220%':'100%'};
+ver();sum1();
+// 第四天
+const sh=(n,d,q)=>`<details><summary><b>${n}</b></summary><p>${d}</p>${G(q||n)}</details>`;
+const H4=(t,c)=>`<h2 style="border-color:${c}">${t}</h2>`;
+const info=(t,x)=>`<details><summary><b>${t}</b></summary><p>${x}</p></details>`;
+const ck=(p,a)=>a.map((t,i)=>`<label><input type="checkbox" data-q="${p}${i}">${t}</label>`).join('');
+$('d4tl').innerHTML=H4('上午｜淺草','#c8402f')+
+info('雷門 Kaminarimon・約 20 分','正式名稱「風雷神門」，是淺草寺的總門，左右供奉風神與雷神，祈求風調雨順、免於災害。現在的門 1960 年重建，大燈籠由松下幸之助捐贈，底部有龍雕刻。拍照：退到對街合法人行道取全景；燈籠下仰拍龍雕；四人合照趁早到。勿擋通道。'+G('雷門'))+
+info('仲見世商店街・約 40 分','寺院參道商店街，源自江戶時代讓附近居民在參道擺攤，是日本最古老的商店街之一。建議在店前吃完，不要邊走邊吃。')+
+sh('木村家人形焼本舗','浅草 2-3-1｜約 9:00–18:00｜8 個約 ¥600 起。紅豆餡，五重塔與鴿子造型；當日或隔天吃。')+
+sh('常盤堂雷おこし本舗','雷門旁｜米香糖，常溫、耐放，適合帶回台灣。','常盤堂雷おこし本舗')+
+info('其他伴手禮','仙貝、醬油米果（乾燥好帶）、糰子與炸饅頭（現吃）、扇子、手巾、和風小物。價格與保存期限看店頭標示。含肉食品不可帶回台灣。')+
+info('淺草寺 Sensō-ji・約 60 分','傳說 628 年兩兄弟在隅田川捕魚時撈起觀音像，成為寺院起源。本尊聖觀音為秘佛。江戶時代受幕府庇護，周邊成為庶民娛樂中心。1945 年空襲燒毀，本堂 1958 年、五重塔 1973 年重建。寺院屬佛教、入口稱山門；神社屬神道、入口是鳥居。')+
+info('第一次參拜教學','① 山門前輕行一禮。② 手水舍：洗左手、右手、以左手接水漱口、再洗手。③ 常香爐可把煙撥向身上。④ 本堂投香油錢、合掌行禮，<b>不拍手</b>。⑤ 抽籤：投 ¥100、搖籤筒、對號取籤；凶籤可綁在指定架上。⑥ 堂內依告示，不拍本尊與他人。')+
+info('淺草神社與三社祭','本堂旁的淺草神社供奉與觀音傳說有關的三人。每年 5 月的三社祭由町內居民抬神轎，是下町生活的凝聚點；1 月看不到祭典。')+
+H4('淺草必吃','#a47b52')+
+sh('浅草花月堂 本店','浅草 2-7-13｜9:00 起，賣完收店｜大菠蘿麵包，價格依現場。越早越好。','浅草花月堂本店')+
+sh('浅草メンチ','浅草 2-3-3｜約 10:00–19:00（售完止）｜炸肉餅約 ¥400，常排隊。')+
+sh('壽々喜園 浅草本店','多種濃度的抹茶冰淇淋；價格與週日營業看地圖。','壽々喜園 浅草本店')+
+ck('e',['人形燒','雷米果','仙貝','大菠蘿麵包','抹茶冰淇淋','淺草伴手禮'])+
+H4('中午｜鰻魚飯','#c8402f')+
+info('浅草うな鐵 浅草駅前本店（首選）','花川戸 1-2-11，銀座線浅草站 5 號出口約 1 分｜11:00–21:00（L.O. 20:30）｜約 70 席｜每月一次公休，請看營業日曆確認 1/17。備長炭燒鰻，特色有鹽味櫃まぶし。建議四人點醬燒與鹽味各半比較。價格看官網菜單。'+G('浅草うな鐵 浅草駅前本店')+G('https://www.hitsumabushi.com/access/','網路訂位'))+
+info('備選：うな鐵 国際通り店','浅草 1-43-7｜11:30–22:00（L.O. 21:00）｜週二公休，週日營業｜約 35 席。色川週日公休，不列入。'+G('浅草うな鐵 国際通り店'))+
+info('鰻魚三吃','飯分四份。① 原味。② 加蔥、海苔、山葵。③ 倒高湯或茶做茶泡飯。④ 最後用你最喜歡的吃法。')+
+ck('r',['確認四人座位','確認預約時間','訂位成功','保存憑證','確認取消規則'])+
+H4('下午｜秋葉原','#6b3fd0')+
+info('秋葉原的故事','地名源自防火的「秋葉」神社。戰後黑市販售無線電零件，發展成電器街；家電、電腦熱潮後，動漫、遊戲與模型店聚集，成為御宅文化代表。週日中央通通常有步行者天國。')+
+'';
+const P4=[['上野飯店','上野駅'],['淺草','浅草寺'],['秋葉原','秋葉原駅'],['阿美橫町','アメ横']];
+// 地圖：[名稱,x,y,類別,地址,營業,停留]
+const M4=[['上野站',40,40,0,'上野 7-1-1','依列車','出發'],['雷門',250,30,0,'浅草 2-3-1','外觀全天','30分'],['仲見世',275,55,2,'浅草 1 丁目','各店不同','45分'],['淺草寺',295,28,0,'浅草 2-3-1','本堂 1 月約 6:30–17:00','45分'],['うな鐵駅前本店',300,85,1,'花川戸 1-2-11','11:00–21:00','75分'],['秋葉原電器街',200,120,0,'外神田','各店不同','105分'],['at-home cafe',195,200,1,'外神田 1-11-4','週日 10:00–22:00','60–75分'],['阿美橫町',70,110,2,'上野 4～6 丁目','各店不同','90分'],['二木の菓子',95,140,2,'上野 4-1-8','約 10:00–20:00','30分']];
+let F4=-1;
+function map4(){const P=M4.map((m,i)=>i).filter(i=>F4<0||M4[i][3]===F4);
+$('m4').innerHTML=(F4<0?`<polyline points="${P.map(i=>M4[i][1]+','+M4[i][2]).join(' ')}" fill="none" stroke="#c8402f" stroke-dasharray="4 4"/>`:'')+P.map(i=>{const m=M4[i];return `<g data-g="${i}" tabindex="0" style="cursor:pointer"><circle cx="${m[1]}" cy="${m[2]}" r="11" fill="${['#c8402f','#8a5a2b','#3b2a78'][m[3]]}"/><text x="${m[1]}" y="${m[2]+4}" text-anchor="middle" font-size="10" fill="#fff">${i+1}</text></g>`}).join('')}
+$('d4route').innerHTML=['全部','景點','餐廳','購物'].map((t,i)=>`<button data-f4="${i-1}">${t}</button>`).join('')+'<button id="z4">放大／還原</button><div class="mb"><svg id="m4" viewBox="0 0 330 220" style="display:block;width:100%"></svg></div><p id="i4">非比例示意圖，點號碼看資訊。</p>'+[['A 上野→淺草','銀座線約 5 分'],['B 淺草步行','雷門→仲見世→本堂約 300 公尺；鰻魚店在淺草站旁'],['C 淺草→秋葉原','銀座線到末廣町，或筑波快線浅草→秋葉原（約 5 分，兩個淺草站位置不同）'],['D 秋葉原步行','各店約 2–8 分'],['E 秋葉原→上野','JR 山手線約 4 分'],['F 阿美橫町','上野站不忍口往御徒町約 500 公尺']].map(r=>`<p><b>${r[0]}</b>：${r[1]}</p>`).join('');
+$('m4').onclick=e=>{const g=e.target.closest('[data-g]');if(!g)return;const m=M4[+g.dataset.g];$('i4').innerHTML=`<b>${+g.dataset.g+1}. ${m[0]}</b><br>${m[4]}｜${m[5]}｜停留 ${m[6]}<br>${G(m[0]+' 東京')}`};
+document.querySelectorAll('[data-f4]').forEach(x=>x.onclick=()=>{F4=+x.dataset.f4;map4()});
+let z4=0;$('z4').onclick=()=>{z4^=1;$('m4').style.width=z4?'220%':'100%'};map4();
+$('d4plan').innerHTML=[['08:30','飯店出發'],['09:00','抵達淺草、雷門'],['09:30','仲見世商店街'],['10:15','淺草寺參拜'],['11:00','淺草小吃（可刪）'],['11:30','鰻魚飯'],['12:45','前往秋葉原'],['13:30','秋葉原文化探索與街道觀察'],['15:15','女僕咖啡廳'],['16:30','街景攝影（可刪）'],['17:30','返回上野'],['18:00','阿美橫町：先去小島屋（18:30 關）'],['19:30','晚餐、回飯店整理行李']].map((t,i)=>`<label><input type="checkbox" data-q="h${i}"><b>${t[0]}</b> ${t[1]}</label>`).join('')+info('行程調整','排隊久：刪小吃，先保鰻魚飯與咖啡廳訂位時間。下雨：仲見世有遮蔽，秋葉原改室內大樓。店休：鰻魚改國際通り店（週日營業，需先訂）。超時：刪街景攝影時段。');
+$('maid').innerHTML=info('起源與文化','2000 年代初秋葉原出現女僕咖啡廳，源自遊戲與動漫中的女僕角色。當地聚集大量御宅族，因而成為中心。和一般咖啡廳不同，重點是角色扮演與互動。客人被稱為「ご主人様」（主人）與「お嬢様」（大小姐），像回到自己的宅邸。「萌え」是對角色的喜愛之情，「萌え萌えキュン」是手比愛心的美味咒語；at-home 自稱此咒語的發源店。電視與流行語讓它從次文化變成觀光體驗。')+
+info('分店比較','<b>本店</b>：外神田 1-11-4 ミツワビル 3–7F，多樓層，優先券樓層當天公布。<br><b>AKIBA カルチャーズZONE 店</b>：外神田 1-7-6 5F，有舞台空間；優先入場適用於未舉辦 cosplay 活動的區域。<br>兩店：平日 11:00–22:00、週末 10:00–22:00；官網皆可訂含優先入場的套票；券<b>只限購買的分店</b>。')+
+info('套票、費用與第一次流程','官網套票含：優先入場、餐點或甜點、軟性飲料、一張 Cheki 合照與相片收納套。停留 1 小時。價格在訂票畫面確認。加點、追加 Cheki、其他體驗另計。流程：入場→店員說明→點餐（蛋包飯彩繪）→互動與咒語→需要才加購 Cheki→結帳離開。')+
+info('四人預約步驟','① 開官方訂票頁 ② 選分店 ③ 選 2027/01/17 ④ 4 人（5 人以上才可能分桌）⑤ 選時段（建議 15:15–15:30，可於選定時間起 30 分內到）⑥ 看內容與總額 ⑦ 付款（<b>原則不退款</b>，可加購退款選項）⑧ 存 QR Code。若日期尚未開放，代表還不能訂，12 月底到 1 月初再查。現場排隊為替代方案，週日等候時間無官方數字。')+
+`<div class="warn">狀態：尚未預約。禁止拍攝店員與其他客人、錄音錄影、肢體接觸、索取私人聯絡方式；不勉強同伴互動。</div>${G('https://www.maidcafe-athome.com/tickets/akihabara-booking','官方訂票')}${G('https://www.cafe-athome.com/','日文官網')}`+ck('m',['選好分店','確認總額','付款完成','保存 QR Code']);
+$('amebox').innerHTML=info('商店街的故事','戰後物資短缺，上野高架旁形成黑市。糖很珍貴，許多攤商賣「飴」；也賣美軍流出的物資，「アメ横」名稱常見說法就來自「飴」與「America」。批發、薄利多銷的傳統讓零食、乾貨與折扣店一路延續，年末採買人潮是上野的風景。全長約 500 公尺、約 400 家店。')+
+sh('二木の菓子（第一營業所）','上野 4-1-8｜約 10:00–20:00｜1947 年起販售。KitKat、Jagabee、Jagarico、洋芋片、抹茶零食、米果、糖果，量多划算。','二木の菓子 第一営業所')+
+sh('小島屋（堅果果乾）','上野 6-4-8｜10:30–18:30、不定休｜杏仁、核桃、腰果、果乾專門店，可選無調味；重量、價格、期限看包裝。','アメ横 小島屋')+
+sh('日本茶','煎茶清香、配餐；玄米茶有炒米香；焙茶焙煎香、咖啡因較低；玉露甘甜，低溫慢泡。店家尚未查證，用地圖找營業中的茶店。','御徒町 日本茶 専門店')+
+info('爸媽的米果','醬油仙貝、海苔米果、鹽味米果、綜合禮盒都不甜。選個別包裝；太硬的不一定適合長輩。先看成分有無肉類萃取物。')+
+'<h2>爸媽過年禮物</h2>'+ck('g',['煎茶','玄米茶','焙茶','無調味綜合堅果','杏仁','核桃','醬油仙貝','海苔米果','綜合米果禮盒'])+'<h2>同事及朋友</h2>'+ck('f',['日本限定 KitKat（キットカット）','Jagabee（じゃがビー）','Jagarico（じゃがりこ）','抹茶餅乾','日本限定洋芋片','巧克力','糖果軟糖'])+'<h2>自己</h2>'+ck('z',['日本限定零食','日本茶','特色紀念品']);
+$('customs').innerHTML=info('通常可帶（仍看成分、保留原包裝）','商業包裝已加工茶葉；烘焙或煮熟的堅果；不含肉的米果、仙貝；已加工乾燥的水果乾。')+info('需申報或向檢疫櫃台確認','生堅果、種子、植物產品、加工狀態不明的半乾果；含「肉類萃取物／肉粉」的零食（尚待確認，成分不明就不要買）。')+info('禁止攜帶','生鮮水果；肉乾、肉鬆、香腸等肉製品（真空包裝也一樣）；含肉三明治、飯糰；雞皮零食。違規可處 NT$1 萬至 100 萬。')+'<div class="warn">規定會改，出發前查 <a href="https://www.aphia.gov.tw/">防檢署</a>；不確定就主動申報。</div>';
+const C4=['交通','淺草小吃','鰻魚飯','秋葉原購物','女僕咖啡廳','伴手禮','晚餐'];
+$('bud4').innerHTML=C4.map((t,i)=>`<b>${t}</b><div style="display:flex;gap:8px"><input type="text" inputmode="numeric" data-p="c${i}" placeholder="預算 ¥"><input type="text" inputmode="numeric" data-p="d${i}" placeholder="實際 ¥"></div><label><input type="checkbox" data-q="pd${i}">已付款</label>`).join('')+'匯率（1¥=NT$）<input type="text" inputmode="decimal" data-p="rate" placeholder="0.21">';
+function sum7(){}
+bindQ();
+function day(n){[0,1,2,3,4].forEach(i=>$('d'+i).hidden=i!==n);$('sub').hidden=n!==2;document.querySelectorAll('[data-day]').forEach(b=>{b.classList.toggle('on',+b.dataset.day===n);b.setAttribute('aria-pressed',+b.dataset.day===n)})}
+const go=n=>{day(n);try{history.replaceState(null,'','#day'+n)}catch(e){}scrollTo(0,0)};
+$('homelist').innerHTML=['第一天｜東京初見 1/14','第二天｜東京迪士尼 1/15','第三天｜富士山河口湖 1/16','第四天｜淺草・秋葉原 1/17'].map((t,i)=>`<button class="box" style="display:block;width:100%" data-day="${i+1}">${t}</button>`).join('');
+document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>go(+b.dataset.day));
+const H=location.hash,m=H.match(/^#day([0-4])$/);day(m?+m[1]:H?2:0);
+</script><script>
+(()=>{
+const H='TOSEI HOTEL COCONE 上野',MN={transit:'大眾運輸',walking:'步行',driving:'車行'};
+const url=(a,b,m)=>`https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(a)}&destination=${encodeURIComponent(b)}&travelmode=${m}`;
+const nav=l=>`<a class="btn" target="_blank" rel="noopener" href="${url(l[1],l[2],l[3])}">${MN[l[3]]}導航：${l[0]}</a>`;
+const chain=(names,qs,m)=>names.slice(1).map((n,i)=>[`${names[i]} → ${n}`,qs[i],qs[i+1],Array.isArray(m)?m[i]:m]);
+const P1=['成田機場','飯店','拉麵店','麻布十番','63ANGEL','東京鐵塔','上野超商','飯店'],Q1=['成田空港第2ターミナル',H,'麺処花田 上野店','麻布十番商店街','東京都港区六本木3-8-15','東京タワー','上野駅',H];
+const legs1=[...chain(P1,Q1,['transit','walking','transit','walking','transit','transit','walking']),['拉麵店 → 63ANGEL（不去麻布十番）',Q1[2],Q1[4],'transit']];
+const P2=['飯店','迪士尼','美女與野獸','美女村莊','怪獸電力公司','星際旅行','午餐','爆米花','米妮遊行','巨木筏','巨雷山','眾彩遊行','米奇音樂世界','晚餐','城堡','夢之光','煙火','世界市集','飯店'];
+const T='東京ディズニーランド ';
+const Q2=[H,'東京ディズニーランド',...['美女と野獣 魔法のものがたり','美女と野獣エリア','モンスターズ・インク ライド＆ゴーシーク','スター・ツアーズ','トゥモローランド・テラス','トゥモローランド','プラザ','トムソーヤ島いかだ','ビッグサンダー・マウンテン','ウエスタンランド','ファンタジーランド・フォレストシアター','ハングリーベア・レストラン','シンデレラ城','プラザ','シンデレラ城','ワールドバザール'].map(x=>T+x),H];
+const legs2=chain(P2,Q2,P2.slice(1).map((x,i)=>i===0||i===P2.length-2?'transit':'walking'));
+const P3=['飯店','淺間公園','本町通','忍野八海','羅森','大石公園','飯店'],Q3=[H,'新倉山浅間公園','日川時計店 富士吉田','忍野八海','ローソン 富士河口湖町役場前店','河口湖 大石公園',H];
+const legs3=chain(P3,Q3,'driving');
+const P4=['飯店','雷門','仲見世','淺草寺','鰻魚飯','秋葉原','女僕咖啡','阿美橫町','小島屋','二木の菓子','飯店'];
+const Q4=[H,'浅草寺 雷門','浅草 仲見世通り','浅草寺 本堂','浅草うな鐵 浅草駅前本店','秋葉原駅','あっとほぉーむカフェ 秋葉原本店','アメ横','アメ横 小島屋','二木の菓子 第一営業所',H];
+const legs4=chain(P4,Q4,P4.slice(1).map((x,i)=>[0,4,6].includes(i)?'transit':'walking'));
+const L=[legs1,legs2,legs3,legs4];
+L.forEach((l,i)=>{const m=document.querySelector(`#d${i+1} main`),b=document.createElement('div');
+b.innerHTML=`<h2>當天完整路線・逐段導航</h2><p>依行程順序。車站、轉乘、時間與距離以 Google Maps 當下結果為準（尚未逐段驗證）。${i===2?'團體巴士實際路線由業者安排。':''}</p><details><summary><b>展開 ${l.length} 段路線</b></summary>${l.map((x,j)=>`<p>${j+1}. ${nav(x)}</p>`).join('')}</details>`;m.appendChild(b)});
+
+// 歷史文化併入各站：關鍵字 → [歷史故事, 文化與細節]
+const C={
+'上野':['上野因寬永寺門前而繁榮，明治後有公園、博物館與鐵道，成為北方旅人進東京的玄關。','下町重實惠與人情。拉麵從中華麵演變，各店湯頭反映自己的性格；吃麵出聲不失禮。'],
+'麻布十番':['寺院門前町發展出的商店街；「十番」名稱常見說法與江戶時代河川工程的工區編號有關。','周邊使館多，老鋪與國際住民共存。找找傳說與童謠有關的きみちゃん像。'],
+'63ANGEL':['六本木戰後因外國人聚集發展夜生活，後來加入美術館與複合建築，成為藝術與娛樂並存的街區。','日本的表演俱樂部重視整場節目編排與觀眾應援。'],
+'東京鐵塔':['1958 年完工、333 公尺，為整合電波發送而建，象徵戰後復興與高度成長。','紅白（國際橙）塗裝兼顧航空識別；冬季暖色燈光是招牌。附近增上寺是德川家菩提寺，古寺與鐵塔同框很有時代感。'],
+'早餐':['便利商店 1970 年代起在日本普及，發展出飯糰分離包裝等細節。','熱食與冷藏品分區，垃圾帶回飯店丟。'],
+'World Bazaar':['東京迪士尼 1983 年開幕，是美國以外第一座迪士尼樂園，由日本 Oriental Land 公司取得授權營運。','沿用美式主題分區，加上大屋頂因應日本氣候；日本遊客的伴手禮與角色裝扮文化特別鮮明。'],
+'遊行':['遊行用花車、音樂與角色把各故事串成一場流動演出。','日本觀眾習慣坐地觀賞，讓後排看得到。'],
+'淺間公園':['富士山是火山，多期噴發層層堆成；最近一次大噴發是 1707 年寶永噴發。忠靈塔 1958 年建，紀念戰歿者。','富士山是信仰對象，淺間神社祭祀山神；2013 年以信仰與藝術列世界文化遺產。塔的五層屋簷是拍照時的節奏線。'],
+'本町通':['富士吉田是御師町，御師接待並引導富士講信徒登山。','當地有織物產業傳統。觀察山與日常招牌的尺度對比。'],
+'午餐':['富士山麓火山土壤不利種稻，麵食因此發達。','吉田烏龍麵偏硬有嚼勁；餺飥是味噌寬麵煮南瓜的山梨家常料理。'],
+'大石公園':['河口湖由熔岩堰塞形成，是富士五湖觀光中心。葛飾北齋《富嶽三十六景》讓富士山意象傳遍世界。','浮世繪畫過湖面倒影的富士；試著比較實景與倒影。'],
+'雷門':['正式名風雷神門。現門 1960 年重建，燈籠由松下幸之助捐獻。','風神與雷神象徵風調雨順。燈籠底部有龍雕。'],
+'仲見世':['江戶時代讓鄰近居民在參道設店，作為清掃寺院的回報，逐漸形成商店街。','參拜後買人形燒、雷米果是庶民娛樂的延續；看看鐵捲門上的繪畫。'],
+'淺草寺 Senso':['628 年觀音像現身隅田川的傳說是起源；江戶時期淺草成為庶民娛樂與商業中心。','抽籤源自寺院占吉凶的傳統。寺是佛教；旁邊淺草神社屬神道。三社祭讓居民一起抬神轎。'],
+'鰻':['蒲燒在江戶時代普及，醬油與味醂讓滋味定型。','關東多先蒸後烤，口感鬆軟；名古屋櫃まぶし講究一碗多吃。'],
+'秋葉原的故事':['戰後無線電零件攤聚集，成為電器街；電腦熱潮後，動漫遊戲店進駐。','御宅文化重收藏與考究；招牌、扭蛋與二手櫥窗是觀察重點。'],
+'復古商店街':['戰後黑市起家，「アメ」常見說法來自飴與 America。','沿高架下的叫賣與批發，是上野生活的一部分，歲末尤其熱鬧。']};
+function enrich(){document.querySelectorAll('#list1>details,#list>details,#list3>details,#d4tl>details').forEach(d=>{if(d.dataset.r)return;d.dataset.r=1;
+const t=d.querySelector('summary').textContent,k=Object.keys(C).find(k=>t.includes(k));
+if(k)d.insertAdjacentHTML('beforeend',`<details><summary>歷史故事</summary><p>${C[k][0]}</p></details><details><summary>文化與值得觀察的細節</summary><p>${C[k][1]}</p></details>`);
+const box=d.parentNode.id,i=[...d.parentNode.children].indexOf(d);
+if(box==='list'){d.insertAdjacentHTML('beforeend',nav(legs2[i+1]))}
+if(box==='list3'&&legs3[i])d.insertAdjacentHTML('beforeend',nav(legs3[i]));
+if(box==='list1'){const m={fly:0,ramen:V?2:7,azabu:3,angel:4,tower:5,konbini:6}[d.querySelector('[data-q]')?.dataset.q.slice(2)];if(m!==undefined)d.insertAdjacentHTML('beforeend',nav(legs1[m]))}
+if(box==='d4tl'){const m=[['雷門',1],['仲見世商店街',2],['淺草寺 Sens',3],['駅前本店',4]].find(a=>t.includes(a[0]));if(m)d.insertAdjacentHTML('beforeend',nav(legs4[m[1]]))}})}
+const old=ver;ver=function(){old();enrich()};
+// 原本獨立的介紹移進對應行程
+const card=(id,k)=>[...document.querySelectorAll(id+'>details')].find(d=>d.querySelector('summary').textContent.includes(k));
+const move=(el,to)=>{if(el&&to){to.appendChild(el)}};
+const h2=(day,t)=>[...document.querySelectorAll(day+' h2')].find(h=>h.textContent.includes(t));
+const absorb=(day,t,to)=>{const h=h2(day,t);if(!h||!to)return;const b=h.nextElementSibling;const w=document.createElement('details');w.innerHTML=`<summary>${h.textContent}</summary>`;w.appendChild(b);to.appendChild(w);h.remove()};
+ver();
+absorb('#d3','認識富士山',card('#list3','淺間公園'));
+absorb('#d3','八個池',card('#list3','忍野八海'));
+move($('pond')?.nextElementSibling,card('#list3','忍野八海'));
+[['#d1','今天認識'],['#d4','今天認識']].forEach(([d,t])=>{const h=h2(d,t);if(h){h.nextElementSibling.remove();h.remove()}});
+// 個人預算
+['#d1:第一天費用','#d4:第四天預算'].forEach(x=>{const[d,t]=x.split(':'),h=h2(d,t);if(h){h.hidden=true;h.nextElementSibling.hidden=true}});
+$('budget').hidden=$('sum').hidden=true;
+const q=document.querySelector('[data-j="qty"]');if(q){q.parentNode.hidden=true}
+const CAT=['交通','餐飲','門票','購物','住宿','其他','台幣支付（NT$，如團費）'];
+const val=k=>+D[k]||0,rate=()=>+D.bzr||0.21;
+CAT.length;
+[1,2,3,4].forEach(n=>{const b=document.createElement('div');b.innerHTML=`<h2>我的 DAY 0${n} 花費</h2><div class="box"><p>只記我一個人。前六項填日圓。</p>${CAT.map((c,i)=>`<b>${c}</b><div style="display:flex;gap:8px"><input type="text" inputmode="decimal" data-z="bz${n}_${i}b" placeholder="預算"><input type="text" inputmode="decimal" data-z="bz${n}_${i}a" placeholder="實際"></div><label><input type="checkbox" data-q="bz${n}_${i}p">已付款</label>`).join('')}<p data-s="${n}"></p></div>`;document.querySelector(`#d${n} main`).appendChild(b)});
+$('homelist').insertAdjacentHTML('beforeend','<h2>我的全程花費</h2><div class="box">匯率（1 ¥ = NT$，自行更新）<input type="text" inputmode="decimal" data-z="bzr" placeholder="0.21"><p data-s="0"></p></div>');
+if(D.bz3_6b===undefined)D.bz3_6b='2432';
+function total(){const f=(ns,t)=>ns.reduce((a,n)=>{const y=[0,1,2,3,4,5].reduce((s,i)=>s+val(`bz${n}_${i}${t}`),0);return a+y*rate()+val(`bz${n}_6${t}`)},0);
+document.querySelectorAll('[data-s]').forEach(p=>{const n=+p.dataset.s,ns=n?[n]:[1,2,3,4],b=Math.round(f(ns,'b')),a=Math.round(f(ns,'a'));p.innerHTML=`<b>預算約 NT$${b.toLocaleString()}<br>實際約 NT$${a.toLocaleString()}<br>${a>b?'超支':'剩餘'} NT$${Math.abs(b-a).toLocaleString()}</b>`})}
+document.querySelectorAll('[data-z]').forEach(e=>{e.value=D[e.dataset.z]??'';e.oninput=()=>{D[e.dataset.z]=e.value;save();total()}});
+bindQ();total();
+})();
+</script>
+<style>
+.quest{border:2px dashed var(--gold);border-radius:14px;padding:10px 12px;margin:12px 0;background:#fffaf0}
+.stamp{display:inline-block;border:3px double #b8392b;color:#b8392b;border-radius:50%;width:74px;height:74px;line-height:1.2;font:700 13px/1.2 "Noto Serif TC",serif;text-align:center;padding:18px 4px;transform:rotate(-10deg);margin:6px}
+.stamp.pop{animation:pop .5s}@keyframes pop{0%{transform:scale(2) rotate(10deg);opacity:0}100%{transform:scale(1) rotate(-10deg)}}
+@media(prefers-reduced-motion:reduce){.stamp.pop{animation:none}}
+.quest textarea{width:100%;min-height:70px;font:inherit;border:1px solid var(--gold);border-radius:8px;padding:6px}.quest img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+</style>
+<script>
+(()=>{
+// 類別：景 文 食 攝；前面加 * 為選做。格式：[卡片關鍵字,關卡名,故事,[任務]]
+const Q=[
+[['成田','啟程・踏入東京','第一章從行李落地開始。',['景入住或寄放行李並記下時間','景找一樣和台灣不同的上野街頭細節','*食記下第一次在日本超商看到的新奇商品']],
+['上野拉麵','第一碗東京','下町的拉麵是旅人的接風菜。',['食吃一碗拉麵，先喝一口原味湯','文記下湯頭是醬油、豚骨、味噌或其他']],
+['麻布十番','支線・十番老街','寺院門前町長成的商店街。',['*景找到きみちゃん像並讀它的故事','*食吃一個現烤鯛魚燒','*文找一家老鋪，看它賣什麼']],
+['63ANGEL','霓虹下的舞台','六本木曾有軍事設施與外國人聚集的歷史，後來長出夜生活與藝術街區。',['景18:00 前抵達並完成入場','文看完演出，寫下最難忘的一幕','文遵守場內拍照與應援規定']],
+['東京鐵塔','戰後之塔','1958 年的鐵塔見證高度成長。',['攝在安全的人行道拍一張鐵塔夜景','文說出鐵塔高度與它原本的用途','文寫下第一天的東京印象']]],
+[['World Bazaar','進入童話','1983 年起，日本有了美國以外第一座迪士尼樂園。',['文抬頭找出大屋頂和店面細節','景四人確認抽選與預約']],
+['魔法故事','城堡裡的故事','1991 年動畫化為 2020 年開幕的設施。',['景體驗美女與野獸設施','文找一處暗示劇情的布景','攝拍一張城堡照片']],
+['怪獸電力','捉迷藏','電影之後的怪獸城市。',['景完成迷藏巡遊車','文用手電筒找到一個反應機關']],
+['星際旅行','前往銀河','星戰宇宙的模擬飛行。',['景完成星際旅行','文記下這次遇到的場景']],
+['爆米花','限定的香氣','邊排隊邊吃爆米花是日本迪士尼常見風景。',['*食嘗一種爆米花口味']],
+['Minnie','午間遊行','花車與音樂的流動舞台。',['景欣賞遊行','攝拍下最喜歡的花車']],
+['巨雷山','失控礦車','淘金熱後的礦山傳說。',['*景體驗巨雷山（依身體狀況與營運）','文找出兩個礦山道具']],
+['米奇魔法','森林劇場','室內劇場裡的經典故事。',['*景抽中或購票後觀賞','*文記下最喜歡的一段音樂']],
+['夢之光','光之遊行','電子大遊行自 1985 年傳承至今。',['景欣賞夢之光','攝拍一張燈光花車']],
+['灰姑娘城','城堡夜色','以 1950 年《仙履奇緣》為靈感。',['攝完成四人或單人城堡夜照','文寫下今天的魔法瞬間']]],
+[['淺間公園','398 階的回望','忠靈塔 1958 年為紀念戰歿者而建。',['景安全走到展望台（天候不佳可放棄）','文認識忠靈塔與淺間神社的差別','攝拍一張你的富士山代表作（看得到時）']],
+['本町通','山在街的盡頭','御師町曾接待富士講信徒。',['攝在人行道拍街道與富士','文找一處御師町或老街痕跡']],
+['午餐','山麓的味道','火山土壤造就麵食文化。',['*食嘗吉田烏龍麵或餺飥']],
+['忍野八海','八池尋水','富士講信徒登山前在此淨身。',['景至少找到三個池','文解釋湧泉為何清澈','食*嘗一樣當地小吃']],
+['羅森','日常與名山','便利商店與富士山的反差。',['*攝從合法人行道拍一張','文觀察交通規則並讓路']],
+['大石公園','湖畔寫生','熔岩堰塞出河口湖，北齋讓富士意象遠播。',['景觀察湖與山的相對位置','攝拍湖景或倒影','文寫一句你眼中的富士山']]],
+[['雷門','穿越雷門','風神雷神守護寺院入口。',['攝與大燈籠留影','文分辨風神與雷神','文看燈籠底部的龍雕']],
+['仲見世商店街','參道尋味','江戶參拜人潮養出商店街。',['食找一種傳統點心並在店前吃','文觀察鐵捲門或看板上的江戶圖樣']],
+['淺草寺 Sens','觀音的庭院','628 年觀音像現身的傳說。',['文依禮參拜（合掌不拍手）','文說出觀音信仰的起源','景抽一支籤（¥100，選做也可）','景找到五重塔和寶藏門的大草鞋','*景到文化觀光中心 8F 免費展望台（9:00–22:00，雷門對面）']],
+['駅前本店','一鰻三吃','蒲燒是江戶料理代表。',['食品嘗鰻魚飯','*食若點櫃まぶし，完成三種吃法','文記下最喜歡的吃法']],
+['秋葉原的故事','電波到文化','戰後零件攤到御宅文化中心。',['文說出電器街的起源','景走一段中央通，觀察招牌','攝拍一張城市文化照（不拍他人特寫）']],
+['起源與文化','歡迎回家','女僕咖啡廳是角色扮演的款待。',['景完成一次女僕咖啡體驗','文記下一句招呼語或咒語','文遵守拍攝與互動規定']],
+['商店街的故事','市場尋寶','戰後黑市長成庶民市場。',['文說出「アメ横」名稱由來','食找一樣日本特色零食','食完成爸媽新年禮物挑選','食完成同事伴手禮挑選','文記下最喜歡的日本零食']]]];
+const CAT={景:'景點探索章',文:'文化知識章',食:'美食體驗章',攝:'攝影紀錄章'};
+const all=Q.map((day,d)=>day.map((s,i)=>({k:s[0],n:s[1],story:s[2],id:`q${d}_${i}`,d,t:s[3].map((x,j)=>{const o=x.includes('*'),y=x.replace('*','');return{c:y[0],x:y.slice(1),o,id:`q${d}_${i}_${j}`}})})));
+const req=s=>s.t.filter(t=>!t.o),done=s=>{const r=req(s);return r.length?r.every(t=>D[t.id]):s.t.some(t=>D[t.id])};
+// 照片存 IndexedDB
+const db=new Promise(r=>{try{const o=indexedDB.open('trip',1);o.onupgradeneeded=()=>o.result.createObjectStore('p');o.onsuccess=()=>r(o.result);o.onerror=()=>r(null)}catch(e){r(null)}});
+const photos={};
+async function put(k,v){const d=await db;if(!d)return false;return new Promise(r=>{const t=d.transaction('p','readwrite');v?t.objectStore('p').put(v,k):t.objectStore('p').delete(k);t.oncomplete=()=>r(true);t.onerror=t.onabort=()=>r(false)})}
+const boxes={};
+function build(s){const el=document.createElement('div');el.className='quest';el.innerHTML=`<b>第 ${+s.id.split('_')[1]+1} 關｜${s.n}</b><p>${s.story}</p>${s.t.map(t=>`<label><input type="checkbox" data-t="${t.id}">${t.o?'（選做）':''}${t.x}</label>`).join('')}<p><small>完成條件：勾完所有非選做任務（全是選做時完成任一項）。付費或受天候影響的項目可略過並記在心得。</small></p><span data-st="${s.id}"></span><b>我的紀錄</b><textarea data-note="${s.id}" placeholder="感受或心得"></textarea><div data-ph="${s.id}"></div><label class="btn">加入照片<input type="file" accept="image/*" data-up="${s.id}" hidden></label><button data-rm="${s.id}" hidden>移除照片</button>`;return el}
+const SEL=['#list1>details','#list>details','#list3>details','#d4 details'];
+function attach(){all.forEach((day,d)=>day.forEach(s=>{const c=[...document.querySelectorAll(SEL[d])].find(x=>x.querySelector('summary').textContent.includes(s.k));const el=boxes[s.id]||(boxes[s.id]=build(s));if(c){if(el.parentNode!==c)c.appendChild(el)}else if(!el.isConnected||el.parentNode.matches('details')){document.querySelector(`#d${d+1} main`).appendChild(el)}}))}
+const old=ver;ver=function(){Object.values(boxes).forEach(b=>{if(b.closest('#list1'))b.remove()});old();attach()};
+attach();
+const top=[1,2,3,4].map(n=>{const e=document.createElement('div');e.className='box';e.id='prog'+n;const m=document.querySelector(`#d${n} main`);m.insertBefore(e,m.firstChild);return e});
+const home=document.createElement('div');$('homelist').insertBefore(home,$('homelist').firstChild);
+const seen=new Set();let first=true;
+const stamp=(k,t)=>{const fresh=!seen.has(k)&&!first;seen.add(k);return `<span class="stamp${fresh?' pop':''}">${t}</span>`};
+function paint(){const stat=ss=>{const t=ss.flatMap(req),n=t.filter(x=>D[x.id]).length;return{n,m:t.length,p:t.length?Math.round(n/t.length*100):0}};
+all.flat().forEach(s=>{const e=boxes[s.id].querySelector('[data-st]'),ok=done(s);if(!ok){seen.delete(s.id);e.innerHTML=''}else if(!e.innerHTML)e.innerHTML=stamp(s.id,s.n)});
+all.forEach((day,d)=>{const x=stat(day),ok=x.n===x.m;if(!ok)seen.delete('day'+d);top[d].innerHTML=`<b>今日闖關 ${x.p}%</b>（${x.n}/${x.m}）<progress max="${x.m}" value="${x.n}"></progress>${ok?stamp('day'+d,`DAY ${d+1} 完成`):''}`});
+const S=all.flat(),x=stat(S),got=S.filter(done),tk=S.flatMap(s=>s.t),cu=tk.filter(t=>t.c==='文'&&D[t.id]).length;
+const badges=Object.entries(CAT).map(([c,n])=>{const r=tk.filter(t=>t.c===c&&!t.o);return r.every(t=>D[t.id])?stamp('c'+c,n):''}).join('')+all.map((day,d)=>day.every(s=>req(s).every(t=>D[t.id]))?stamp('hd'+d,`DAY ${d+1} 完成`):'').join('')+(x.n===x.m?stamp('all','東京旅行總成就'):'');
+home.innerHTML=`<div class="box"><b>旅行護照・四天完成 ${x.p}%</b><progress max="${x.m}" value="${x.n}"></progress>${all.map((day,d)=>`DAY ${d+1}：${stat(day).p}%`).join('｜')}<br>景點印章 ${got.length}/${S.length}｜文化任務 ${cu}｜照片 ${Object.keys(photos).length}<br>${got.map(s=>stamp('h'+s.id,s.n)).join('')}${badges}</div>`;first=false}
+document.querySelectorAll('[data-t]').forEach(c=>{c.checked=!!D[c.dataset.t];c.onchange=()=>{D[c.dataset.t]=c.checked;save();paint()}});
+const show=id=>{const b=boxes[id];b.querySelector('[data-ph]').innerHTML=photos[id]?`<img alt="我的旅行照片" src="${photos[id]}">`:'';b.querySelector('[data-rm]').hidden=!photos[id]};
+all.flat().forEach(s=>{const b=boxes[s.id],n=b.querySelector('textarea');n.value=D['n_'+s.id]||'';n.oninput=()=>{D['n_'+s.id]=n.value;save()};
+b.querySelector('[data-rm]').onclick=async()=>{await put(s.id,null);delete photos[s.id];show(s.id);paint()};
+b.querySelector('[data-up]').onchange=e=>{const f=e.target.files[0];if(!f)return;const u=URL.createObjectURL(f),im=new Image();im.onload=async()=>{const k=Math.min(1,1000/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);URL.revokeObjectURL(u);const v=cv.toDataURL('image/jpeg',.8);const ok=await put(s.id,v);photos[s.id]=v;show(s.id);if(!ok)b.querySelector('[data-ph]').insertAdjacentHTML('beforeend','<div class="warn">這台裝置無法保存照片，重新整理後會消失。</div>');paint()};im.src=u;e.target.value=''}});
+paint();
+db.then(d=>{if(!d)return;d.transaction('p').objectStore('p').openCursor().onsuccess=e=>{const c=e.target.result;if(!c)return paint();if(boxes[c.key]){photos[c.key]=c.value;show(c.key)}c.continue()}});
+})();
+</script>
+<script>
+(()=>{
+const box=document.createElement('div');box.className='box';
+box.innerHTML='<b>保存我的旅行日誌</b><p>日誌檔：之後打開就能看。備份檔：換手機時還原用。兩個都存到雲端。</p><button id="xj">匯出日誌</button><button id="xb">匯出備份</button><label class="btn">還原備份<input id="xr" type="file" accept=".json,application/json" hidden></label><p id="xm"></p>';
+$('homelist').appendChild(box);
+const db=()=>new Promise((ok,no)=>{const o=indexedDB.open('trip',1);o.onupgradeneeded=()=>o.result.createObjectStore('p');o.onsuccess=()=>ok(o.result);o.onerror=()=>no(o.error)});
+const read=async()=>{const d=await db();return new Promise((ok,no)=>{const r={},q=d.transaction('p').objectStore('p').openCursor();q.onsuccess=()=>{const c=q.result;if(!c)return ok(r);r[c.key]=c.value;c.continue()};q.onerror=()=>no(q.error)})};
+const esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+let DL=null;try{if(window.claude&&window.claude.use)window.claude.use('downloads').then(d=>DL=d).catch(()=>{})}catch(e){}
+async function send(name,type,text){
+if(DL){try{await DL.save({filename:name,data:text});$('xm').textContent='已送出 '+name+'，請確認有存到「檔案」。'}catch(e){$('xm').textContent='沒有存成功：'+(e&&(e.code||e.message)||'已取消')}return}const f=new File([text],name,{type});
+try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f]});return}}catch(e){if(e.name==='AbortError')return}
+const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=name;document.body.appendChild(a);a.click();a.remove();$('xm').textContent='已嘗試下載，請到「檔案」確認有沒有收到。'}
+let ready={};
+const prep=async()=>{try{ready=await read()}catch(e){ready=null}};
+prep();document.querySelector('nav [data-day="0"]').addEventListener('click',prep);
+$('xj').onclick=()=>send('tokyo-journal.html','text/html',fullPage());
+$('xb').onclick=()=>{if(!ready){$('xm').textContent='讀不到照片，未匯出。';return}send('tokyo-backup.json','application/json',JSON.stringify({D,photos:ready}))};
+$('xr').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());if(!j.D||!j.photos)throw 0;if(!window.restoreOK){window.restoreOK=true;e.target.value='';$('xm').textContent='還原會覆蓋目前紀錄。確定的話，請再選一次備份檔。';return}const d=await db();await new Promise((ok,no)=>{const t=d.transaction('p','readwrite');t.objectStore('p').clear();for(const k in j.photos)t.objectStore('p').put(j.photos[k],k);t.oncomplete=ok;t.onerror=t.onabort=no});localStorage.tdl=JSON.stringify(j.D);location.reload()}catch(x){$('xm').textContent='還原失敗，請確認選的是備份檔。'}};
+// 新照片加入後，回首頁匯出時重新讀取
+document.querySelectorAll('[data-up],[data-rm]').forEach(x=>x.addEventListener(x.dataset.up?'change':'click',()=>setTimeout(prep,1500)));
+})();
+</script>
+<script>
+window.fullPage=function(){
+const was=V;document.querySelector('[data-ver="1"]').click();
+const live=[...document.body.querySelectorAll('input,textarea')];
+live.forEach(e=>{if(e.tagName==='TEXTAREA')e.textContent=e.value;else if(e.type==='checkbox')e.toggleAttribute('checked',e.checked);else if(e.type!=='file')e.setAttribute('value',e.value)});
+const doc=document.documentElement.cloneNode(true);
+if(!was)document.querySelector('[data-ver="0"]').click();
+doc.querySelectorAll('script,#next,.nx,nav,input[type=file],#xj,#xb,#xm,label.btn').forEach(e=>e.remove());
+doc.querySelectorAll('details').forEach(e=>e.setAttribute('open',''));
+[0,1,2,3,4].forEach(i=>doc.querySelector('#d'+i).removeAttribute('hidden'));
+const body=doc.querySelector('body');body.insertBefore(body.querySelector('#d0'),body.firstChild);
+[4,3,2,1].forEach(i=>body.querySelector('#d0').after(body.querySelector('#d'+i)));
+body.querySelector('#d0 header').insertAdjacentHTML('afterend','<p style="text-align:center">'+[1,2,3,4].map(i=>`<a class="btn" href="#d${i}">第 ${i} 天</a>`).join('')+'</p>');
+doc.querySelector('head').insertAdjacentHTML('beforeend','<style>body{padding-bottom:20px}#d1,#d2,#d3,#d4{break-before:page}#mapbox,.mb{max-height:none;overflow:visible}header,.box,.quest{-webkit-print-color-adjust:exact;print-color-adjust:exact}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}img{break-inside:avoid}textarea{field-sizing:content}</style>');
+return '<!doctype html>'+doc.outerHTML};
+</script>
+</body></html>
